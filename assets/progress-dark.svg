@@ -1,29 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 310" width="100%" role="img" aria-label="Language Breakdown and Repository Telemetry">
   <defs>
-    <clipPath id="stack-clip-dark">
-      <rect x="40" y="82" width="656" height="12" rx="6"/>
-    </clipPath>
+    <clipPath id="stack-clip-dark"><rect x="40" y="82" width="656" height="12" rx="6"/></clipPath>
     <linearGradient id="card-grad-dark" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#0D1117"/>
       <stop offset="100%" stop-color="#09090B"/>
     </linearGradient>
   </defs>
-
   <rect x="8" y="8" width="1184" height="294" rx="16" fill="url(#card-grad-dark)" stroke="#1F2937" stroke-width="1.2"/>
   <line x1="724" y1="30" x2="724" y2="280" stroke="#1F2937" stroke-width="1" stroke-dasharray="3 5"/>
-
-  <!-- Left header -->
   <text x="40" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.8" fill="#38BDF8">01 // LANGUAGE TELEMETRY</text>
   <text x="696" y="46" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#64748B">EXCL. PROFILE REPO</text>
   <text x="40" y="66" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#94A3B8">Byte-weighted source distribution across all 10 engineering repositories</text>
-
-  <!-- Stacked horizontal distribution bar -->
   <rect x="40" y="82" width="656" height="12" rx="6" fill="#1E293B"/>
-  <g clip-path="url(#stack-clip-dark)">
-    <rect x="40.0" y="82" width="299.4" height="12" fill="#38BDF8"/><rect x="339.4" y="82" width="143.7" height="12" fill="#22D3EE"/><rect x="483.1" y="82" width="118.0" height="12" fill="#FBBF24"/><rect x="601.2" y="82" width="47.5" height="12" fill="#FB7185"/><rect x="648.6" y="82" width="27.0" height="12" fill="#818CF8"/><rect x="675.7" y="82" width="10.3" height="12" fill="#34D399"/><rect x="686.0" y="82" width="10.0" height="12" fill="#64748B" opacity="0.5"/>
-  </g>
-
-  <!-- Per-language animated bars -->
+  <g clip-path="url(#stack-clip-dark)"><rect x="40.0" y="82" width="299.4" height="12" fill="#38BDF8"/><rect x="339.4" y="82" width="143.7" height="12" fill="#22D3EE"/><rect x="483.1" y="82" width="118.0" height="12" fill="#FBBF24"/><rect x="601.2" y="82" width="47.5" height="12" fill="#FB7185"/><rect x="648.6" y="82" width="27.0" height="12" fill="#818CF8"/><rect x="675.7" y="82" width="10.3" height="12" fill="#34D399"/></g>
   
     <g transform="translate(40, 122)">
       <circle cx="5" cy="5" r="4" fill="#38BDF8"/>
@@ -79,12 +68,9 @@
       </rect>
       <text x="656" y="9" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#94A3B8">1.58% · 18.5 KB</text>
     </g>
-
-  <!-- Right header -->
   <text x="752" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.8" fill="#818CF8">02 // ACCOUNT METRICS</text>
   <text x="1160" y="46" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#64748B">LIVE API</text>
   <text x="752" y="66" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#94A3B8">Verified GitHub REST snapshot · 2026-12-27</text>
-
   
     <g transform="translate(752, 82)">
       <rect width="196" height="88" rx="10" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>

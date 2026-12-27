@@ -11,6 +11,7 @@
   "total_code_bytes": 1174001,
   "latest_push": "2026-12-27",
   "created_at": "2026-04",
+  "pages_url": "https://rahuljaiswal11-max.github.io/rahuljaiswal11-max/",
   "languages": [
     {
       "name": "Python",
@@ -103,6 +104,146 @@
       "Python": 4
     },
     "dsa100_folders": 28
+  },
+  "platforms": {
+    "leetcode": {
+      "configured": false,
+      "handle": "",
+      "status": "UNLINKED"
+    },
+    "codeforces": {
+      "configured": false,
+      "handle": "",
+      "status": "UNLINKED"
+    },
+    "wakatime": {
+      "configured": false,
+      "status": "UNLINKED",
+      "total_seconds": 0,
+      "languages": []
+    }
+  },
+  "commit_velocity_14d": [
+    {
+      "date": "2026-12-14",
+      "commits": 0
+    },
+    {
+      "date": "2026-12-15",
+      "commits": 0
+    },
+    {
+      "date": "2026-12-16",
+      "commits": 0
+    },
+    {
+      "date": "2026-12-17",
+      "commits": 0
+    },
+    {
+      "date": "2026-12-18",
+      "commits": 0
+    },
+    {
+      "date": "2026-12-19",
+      "commits": 0
+    },
+    {
+      "date": "2026-12-20",
+      "commits": 0
+    },
+    {
+      "date": "2026-12-21",
+      "commits": 0
+    },
+    {
+      "date": "2026-12-22",
+      "commits": 4
+    },
+    {
+      "date": "2026-12-23",
+      "commits": 2
+    },
+    {
+      "date": "2026-12-24",
+      "commits": 0
+    },
+    {
+      "date": "2026-12-25",
+      "commits": 4
+    },
+    {
+      "date": "2026-12-26",
+      "commits": 11
+    },
+    {
+      "date": "2026-12-27",
+      "commits": 15
+    }
+  ],
+  "recent_logs": [
+    {
+      "repo": "osteology-hud",
+      "sha": "e1b49fb",
+      "date": "2026-12-27",
+      "message": "chore: use relative asset base paths for GitHub Pages compatibility",
+      "url": "https://github.com/rahuljaiswal11-max/osteology-hud/commit/e1b49fbdd96a5ae216f7e36b6cc50bb91432fb28"
+    },
+    {
+      "repo": "osteology-hud",
+      "sha": "b7748a2",
+      "date": "2026-12-27",
+      "message": "feat(v3): full-body X-ray (skull/hands/torso), 7-gesture hand cursor control, pinch rect sel",
+      "url": "https://github.com/rahuljaiswal11-max/osteology-hud/commit/b7748a2b5fc37ce3e1112d594a83ffe555d47395"
+    },
+    {
+      "repo": "eyetext-ai",
+      "sha": "279ccdd",
+      "date": "2026-12-27",
+      "message": "feat: simplify Eye Control to pure real-webcam full-website eye cursor (v11, remove AAC/keyb",
+      "url": "https://github.com/rahuljaiswal11-max/eyetext-ai/commit/279ccdd12a7661787fca22743b2443eebcc1f947"
+    },
+    {
+      "repo": "eyetext-ai",
+      "sha": "0335e20",
+      "date": "2026-12-27",
+      "message": "fix: fix inverted blendshape/pitch gaze axes, add low-confidence freeze, jump clamping, and ",
+      "url": "https://github.com/rahuljaiswal11-max/eyetext-ai/commit/0335e20d3c9e63dbec52f80d12344de7e6781548"
+    },
+    {
+      "repo": "100-Days-DSA",
+      "sha": "57619b3",
+      "date": "2026-12-27",
+      "message": "Time: 0 ms (100.00%) | Memory: 20.6 MB (35.64%) - LeetSync",
+      "url": "https://github.com/rahuljaiswal11-max/100-Days-DSA/commit/57619b3c569acbbb5f5140395640e55c229102fa"
+    },
+    {
+      "repo": "100-Days-DSA",
+      "sha": "b89cdb7",
+      "date": "2026-12-27",
+      "message": "Added README.md file for Single Number",
+      "url": "https://github.com/rahuljaiswal11-max/100-Days-DSA/commit/b89cdb7a32c09c4b6a53cd8a45401e53a66562b9"
+    },
+    {
+      "repo": "Codeforces-Solutions",
+      "sha": "ecf4140",
+      "date": "2026-12-26",
+      "message": "[Syncode] LeetCode/Medium/Find Minimum in Rotated Sorted Array",
+      "url": "https://github.com/rahuljaiswal11-max/Codeforces-Solutions/commit/ecf4140721521112b47ce8d53d96aacb8efe720b"
+    },
+    {
+      "repo": "Codeforces-Solutions",
+      "sha": "2465bf2",
+      "date": "2026-12-26",
+      "message": "[Syncode] LeetCode/Medium/Search in Rotated Sorted Array",
+      "url": "https://github.com/rahuljaiswal11-max/Codeforces-Solutions/commit/2465bf2701641492c884fce1529c4ddb61321424"
+    }
+  ],
+  "interactions": {
+    "telemetry_pings": 0,
+    "last_ping_at": "",
+    "last_ping_by": "",
+    "guestbook": []
   },
   "repositories": [
     {

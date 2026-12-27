@@ -1,0 +1,75 @@
+name: Interactive HUD (Issue-Ops)
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: interactive-hud-issue-ops
+  cancel-in-progress: false
+
+jobs:
+  process-interaction:
+    if: >-
+      contains(github.event.issue.labels.*.name, 'telemetry-ping') ||
+      contains(github.event.issue.labels.*.name, 'guestbook-sign')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Sanitize payload & update telemetry state
+        id: ops
+        env:
+          ISSUE_AUTHOR: ${{ github.event.issue.user.login }}
+          ISSUE_LABELS: ${{ toJSON(github.event.issue.labels.*.name) }}
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          ISSUE_BODY: ${{ github.event.issue.body }}
+        run: python3 scripts/handle_issue_ops.py
+
+      - name: Regenerate SVGs and validate strict XML
+        run: |
+          python3 scripts/update_readme.py --offline
+          python3 scripts/update_readme.py --validate-only
+
+      - name: Commit & push updated dashboard
+        run: |
+          if git diff --quiet -- data/stats.json docs/data/stats.json assets/ README.md; then
+            echo "No dashboard changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/stats.json docs/data/stats.json assets/ README.md
+          git commit -m "chore(hud): ${{ steps.ops.outputs.action }} (#${{ steps.ops.outputs.ping_count }}) [skip ci]"
+          git push
+
+      - name: Post confirmation & close issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          SAFE_USER: ${{ steps.ops.outputs.safe_user }}
+          SAFE_MSG: ${{ steps.ops.outputs.safe_message }}
+          PING_COUNT: ${{ steps.ops.outputs.ping_count }}
+          ACTION_LABEL: ${{ steps.ops.outputs.action }}
+        run: |
+          gh issue comment "$ISSUE_NUMBER" --body "### Telemetry HUD Updated
+
+          - **Action:** ${ACTION_LABEL}
+          - **Visitor:** @${SAFE_USER}
+          - **Ping Counter:** \`#${PING_COUNT}\`
+          - **Sanitized Entry:** \`${SAFE_MSG}\`
+
+          Your interaction is now live on the profile SVGs and the [3D Command Center](https://rahuljaiswal11-max.github.io/rahuljaiswal11-max/)."
+          gh issue close "$ISSUE_NUMBER" --reason "completed"

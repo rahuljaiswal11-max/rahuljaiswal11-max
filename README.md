@@ -2,55 +2,67 @@
 
 <div align="center">
 
-<!-- HERO BANNER (Dark / Light Adaptive) -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-  <img src="./assets/banner.svg" alt="Rahul Jaiswal — Developer Dashboard Banner" width="100%" />
-</picture>
+<!-- HERO BANNER (Dark / Light Adaptive — Clickable to launch 3D WebGL Command Center) -->
+<a href="https://rahuljaiswal11-max.github.io/rahuljaiswal11-max/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
+    <img src="./assets/banner.svg" alt="Rahul Jaiswal — Autonomous Developer Dashboard Banner" width="100%" />
+  </picture>
+</a>
 
 <br />
 
 <!-- DYNAMIC TYPING SUBTITLE -->
 <a href="https://github.com/rahuljaiswal11-max">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=760&height=34&lines=Building+real-time+AR+%2F+HUD+facial+telemetry+in+TypeScript+%26+Three.js;Researching+corneal+reflection+OCR+%26+478-point+landmark+pipelines;Shipping+multilingual+ML+classifiers+with+Python+%26+Scikit-learn;Practicing+DSA+%26+competitive+programming+in+C%2B%2B%2C+Java+%26+Python" alt="Typing Subtitle" width="100%" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=760&height=34&lines=Interactive+Three.js+%2B+GLSL+3D+Telemetry+Command+Center;Real-time+478-pt+AR+facial+tracking+%26+corneal+reflection+OCR;Autonomous+GitHub+Issue-Ops+terminal+%26+cross-repo+changelog;Zero-dependency+Python+telemetry+%C2%B7+Zero+fabricated+metrics" alt="Typing Subtitle" width="100%" />
 </a>
 
 <br />
 
-<!-- TELEMETRY BAR -->
-<a href="https://github.com/rahuljaiswal11-max?tab=repositories">
-  <img src="https://img.shields.io/badge/PUBLIC_REPOS-10_PROJECTS-09090B?style=for-the-badge&labelColor=0D1117&color=38BDF8" alt="Public Repositories" />
+<!-- PRIMARY CTA ACTION BAR -->
+<a href="https://rahuljaiswal11-max.github.io/rahuljaiswal11-max/">
+  <img src="https://img.shields.io/badge/LAUNCH_INTERACTIVE_3D_HUD_%E2%86%97-0D1117?style=for-the-badge&logo=three.js&logoColor=22D3EE&labelColor=09090B&color=0891B2" alt="Launch Interactive 3D HUD" />
 </a>
-<a href="https://github.com/rahuljaiswal11-max">
-  <img src="https://img.shields.io/github/followers/rahuljaiswal11-max?style=for-the-badge&label=FOLLOWERS&labelColor=0D1117&color=22D3EE" alt="GitHub Followers" />
+<a href="https://github.com/rahuljaiswal11-max/rahuljaiswal11-max/issues/new?template=telemetry_ping.md">
+  <img src="https://img.shields.io/badge/RUN_TELEMETRY_PING-0D1117?style=for-the-badge&logo=githubactions&logoColor=38BDF8&labelColor=09090B&color=38BDF8" alt="Run Telemetry Ping" />
+</a>
+<a href="https://github.com/rahuljaiswal11-max/rahuljaiswal11-max/issues/new?template=guestbook_sign.md">
+  <img src="https://img.shields.io/badge/SIGN_GUESTBOOK-0D1117?style=for-the-badge&logo=gnubash&logoColor=818CF8&labelColor=09090B&color=818CF8" alt="Sign Guestbook" />
+</a>
+
+<br />
+
+<!-- TELEMETRY BADGES -->
+<a href="https://github.com/rahuljaiswal11-max?tab=repositories">
+  <img src="https://img.shields.io/badge/PUBLIC_REPOS-10_PROJECTS-09090B?style=flat-square&labelColor=0D1117&color=38BDF8" alt="Public Repositories" />
 </a>
 <a href="https://github.com/rahuljaiswal11-max/rahuljaiswal11-max/actions/workflows/ci.yml">
-  <img src="https://img.shields.io/github/actions/workflow/status/rahuljaiswal11-max/rahuljaiswal11-max/ci.yml?style=for-the-badge&label=CI_STATUS&labelColor=0D1117&color=818CF8" alt="CI Status" />
+  <img src="https://img.shields.io/github/actions/workflow/status/rahuljaiswal11-max/rahuljaiswal11-max/ci.yml?style=flat-square&label=CI_STATUS&labelColor=0D1117&color=818CF8" alt="CI Status" />
 </a>
 <a href="https://github.com/rahuljaiswal11-max/rahuljaiswal11-max/commits/main">
-  <img src="https://img.shields.io/github/last-commit/rahuljaiswal11-max/rahuljaiswal11-max?style=for-the-badge&label=LAST_SYNC&labelColor=0D1117&color=38BDF8" alt="Last Sync" />
+  <img src="https://img.shields.io/github/last-commit/rahuljaiswal11-max/rahuljaiswal11-max?style=flat-square&label=LAST_SYNC&labelColor=0D1117&color=22D3EE" alt="Last Sync" />
 </a>
 <a href="./LICENSE">
-  <img src="https://img.shields.io/badge/LICENSE-MIT-09090B?style=for-the-badge&labelColor=0D1117&color=22D3EE" alt="MIT License" />
+  <img src="https://img.shields.io/badge/LICENSE-MIT-09090B?style=flat-square&labelColor=0D1117&color=38BDF8" alt="MIT License" />
 </a>
 <a href="https://github.com/rahuljaiswal11-max">
-  <img src="https://komarev.com/ghpvc/?username=rahuljaiswal11-max&style=for-the-badge&label=PROFILE_VIEWS&color=818CF8&abbreviated=true" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=rahuljaiswal11-max&style=flat-square&label=PROFILE_VIEWS&color=818CF8&abbreviated=true" alt="Profile Views" />
 </a>
 
 <br /><br />
 
 <!-- QUICK NAVIGATION -->
 <p align="center">
-  <a href="#-overview">Overview</a> &nbsp;·&nbsp;
-  <a href="#-featured-systems">Systems</a> &nbsp;·&nbsp;
-  <a href="#-tech-stack">Stack</a> &nbsp;·&nbsp;
-  <a href="#-directory-tree">Tree</a> &nbsp;·&nbsp;
-  <a href="#-usage">Usage</a> &nbsp;·&nbsp;
+  <a href="#-flagship">Systems</a> &nbsp;·&nbsp;
+  <a href="#-interactive-ops">Issue-Ops</a> &nbsp;·&nbsp;
+  <a href="#-overview">Architecture</a> &nbsp;·&nbsp;
   <a href="#-telemetry">Stats</a> &nbsp;·&nbsp;
+  <a href="#-activity">Activity</a> &nbsp;·&nbsp;
   <a href="#-algorithms">DSA</a> &nbsp;·&nbsp;
-  <a href="#-roadmap">Roadmap</a> &nbsp;·&nbsp;
-  <a href="#-contributing">Contribute</a>
+  <a href="#-logs">Logs</a> &nbsp;·&nbsp;
+  <a href="#-stack">Stack</a> &nbsp;·&nbsp;
+  <a href="#-usage">Usage</a>
 </p>
 
 </div>
@@ -61,59 +73,52 @@
   <img src="./assets/divider.svg" alt="" width="100%" />
 </picture>
 
-## <a id="-overview"></a>01 // Overview &amp; System Architecture
+## <a id="-flagship"></a>01 // Flagship Systems — Visual Preview Grid
 
-Engineer focused on **real-time computer vision**, **WebGL / AR telemetry interfaces**, **applied machine learning**, and **algorithmic problem solving**. Every project on this profile is built end-to-end — from signal extraction and optical math through browser HUDs, Android apps, and reproducible Python evaluation benches.
+<table>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/rahuljaiswal11-max/osteology-hud">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/preview-osteology-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/preview-osteology-light.svg" />
+          <img src="./assets/preview-osteology.svg" alt="Osteology HUD" width="100%" />
+        </picture>
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/rahuljaiswal11-max/eyetext-ai">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/preview-eyetext-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/preview-eyetext-light.svg" />
+          <img src="./assets/preview-eyetext.svg" alt="EyeText AI" width="100%" />
+        </picture>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/rahuljaiswal11-max/NexText-AI">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/preview-nextext-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/preview-nextext-light.svg" />
+          <img src="./assets/preview-nextext.svg" alt="NexText-AI" width="100%" />
+        </picture>
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/rahuljaiswal11-max/Test-Aircanvas-project-3">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/preview-signbridge-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/preview-signbridge-light.svg" />
+          <img src="./assets/preview-signbridge.svg" alt="SignBridge AI" width="100%" />
+        </picture>
+      </a>
+    </td>
+  </tr>
+</table>
 
-- **Core Focus:** 478-point facial tracking, corneal reflection OCR, procedural GLSL shaders, multilingual NLP classification, and embedded robotics.
-- **Engineering Standard:** Strict separation of client-side and backend compute, non-diagnostic honesty labeling on CV prototypes, and automated GitHub telemetry with zero fabricated metrics.
-
-```mermaid
-flowchart LR
-    classDef obsidian fill:#0D1117,stroke:#38BDF8,stroke-width:1.4px,color:#F8FAFC
-    classDef cyan fill:#09090B,stroke:#22D3EE,stroke-width:1.4px,color:#F8FAFC
-    classDef violet fill:#0D1117,stroke:#818CF8,stroke-width:1.4px,color:#F8FAFC
-
-    PROFILE["rahuljaiswal11-max\nGitHub Profile Hub"]:::cyan
-
-    PROFILE --> CV["Computer Vision & AR"]:::obsidian
-    PROFILE --> ML["Applied ML & NLP"]:::obsidian
-    PROFILE --> EMB["Embedded Systems"]:::obsidian
-    PROFILE --> DSA["Algorithms & CP"]:::violet
-
-    CV --> OH["osteology-hud\nTS · Three.js · MediaPipe"]:::obsidian
-    CV --> ET["eyetext-ai\nPython · JS · Kotlin"]:::obsidian
-    CV --> SB["SignBridge AI\nMediaPipe · OpenCV"]:::obsidian
-
-    ML --> NX["NexText-AI\nScikit-learn · Streamlit"]:::obsidian
-
-    EMB --> RB["Obstacle_Avoiding_Robot\nC++ · Arduino"]:::obsidian
-
-    DSA --> D1["100-Days-DSA\n28 Folders (C++/Java/Py)"]:::violet
-    DSA --> D2["Codeforces-Solutions\n21 Synced Problems"]:::violet
-    DSA --> D3["DSA\n4 Synced Java Solutions"]:::violet
-```
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
-  <img src="./assets/divider.svg" alt="" width="100%" />
-</picture>
-
-## <a id="-featured-systems"></a>02 // Featured Systems
-
-| System | Domain | Stack | Highlights |
-| :--- | :--- | :--- | :--- |
-| **[`osteology-hud`](https://github.com/rahuljaiswal11-max/osteology-hud)** | AR / Computer Vision | `TypeScript` `React` `Three.js` `GLSL` `MediaPipe` `FastAPI` | Real-time 478-point facial telemetry bench with procedural skull shaders, One Euro filtering, 180-frame replay & CSV/JSON export. |
-| **[`eyetext-ai`](https://github.com/rahuljaiswal11-max/eyetext-ai)** | Corneal OCR / Vision | `JavaScript` `Python` `OpenCV` `Tesseract` `Kotlin` `ML Kit` | End-to-end corneal reflection text extraction — live face tracking, radial unwarp, CLAHE, multi-pass OCR, desktop GUI & Android CameraX app. |
-| **[`NexText-AI`](https://github.com/rahuljaiswal11-max/NexText-AI)** | Applied ML / NLP | `Python` `Scikit-learn` `Streamlit` `SQLite` `Plotly` | Multilingual SMS spam classifier (English, Hindi & Hinglish) with feedback loop, analytics dashboard & 97.25% reported test accuracy. |
-| **[`SignBridge AI`](https://github.com/rahuljaiswal11-max/Test-Aircanvas-project-3)** | Gesture Recognition | `Python` `MediaPipe` `OpenCV` `Random Forest` `Streamlit` | Experimental hand gesture recognition over 21 landmarks / 63 normalized features (`POSE_OPEN`, `POSE_FIST`, `POSE_THUMBS_UP`). ⭐ 1 |
-| **[`Obstacle_Avoiding_Robot`](https://github.com/rahuljaiswal11-max/Obstacle_Avoiding_Robot)** | Embedded Robotics | `C++` `Arduino` | Autonomous obstacle-avoidance firmware sketch with hardware build documentation. ⭐ 1 · ⑂ 1 |
-| **[`100-Days-DSA`](https://github.com/rahuljaiswal11-max/100-Days-DSA)** | Algorithms | `C++` `Java` `Python` | 28 LeetCode problem directories (18 C++, 6 Java, 4 Python) tracking consistent 100-day practice. |
-| **[`Codeforces-Solutions`](https://github.com/rahuljaiswal11-max/Codeforces-Solutions)** | Competitive Prog. | `C++` `Java` `Python` | 21 auto-synced solutions across LeetCode (Easy/Med/Hard) and Codeforces with tracked `stats.json`. |
-| **[`DSA`](https://github.com/rahuljaiswal11-max/DSA)** | Algorithms | `Java` | Auto-synced binary search & array problems maintained via Syncode. |
-
-<sub>Early sandbox repositories: [`rahul-demo`](https://github.com/rahuljaiswal11-max/rahul-demo) (⭐ 1) and [`rahul-demo1`](https://github.com/rahuljaiswal11-max/rahul-demo1).</sub>
+<sub>Drop real WebP/GIF demos inside <code>assets/demos/</code> anytime. Additional repositories: <a href="https://github.com/rahuljaiswal11-max/Obstacle_Avoiding_Robot"><code>Obstacle_Avoiding_Robot</code></a> (C++ / Arduino ⭐ 1 · ⑂ 1), <a href="https://github.com/rahuljaiswal11-max/100-Days-DSA"><code>100-Days-DSA</code></a>, <a href="https://github.com/rahuljaiswal11-max/Codeforces-Solutions"><code>Codeforces-Solutions</code></a>, and <a href="https://github.com/rahuljaiswal11-max/DSA"><code>DSA</code></a>.</sub>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
@@ -121,17 +126,22 @@ flowchart LR
   <img src="./assets/divider.svg" alt="" width="100%" />
 </picture>
 
-## <a id="-tech-stack"></a>03 // Tech Stack Matrix
+## <a id="-interactive-ops"></a>02 // Interactive Issue-Ops Terminal &amp; Guestbook
+
+Click either trigger below to open a pre-labeled GitHub Issue. **GitHub Actions** sanitizes the input safely in Python (env vars only, strict allowlist, zero shell interpolation), updates `data/stats.json` &amp; `docs/data/stats.json`, regenerates the SVGs, posts a confirmation comment, and closes the issue automatically.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/guestbook-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/guestbook-light.svg" />
+  <img src="./assets/guestbook.svg" alt="Interactive Issue-Ops Terminal and Guestbook" width="100%" />
+</picture>
 
 <div align="center">
-
-| Category | Technologies |
-| :--- | :--- |
-| **Languages** | <img src="https://skillicons.dev/icons?i=py,ts,js,cpp,java,kotlin,html,css&theme=dark" alt="Languages" /> |
-| **Frontend, 3D & AR** | <img src="https://skillicons.dev/icons?i=react,vite,tailwind,threejs&theme=dark" alt="Frontend and 3D" /> |
-| **Vision, ML & Backend** | <img src="https://skillicons.dev/icons?i=opencv,sklearn,fastapi,sqlite&theme=dark" alt="Vision, ML and Backend" /> |
-| **Tooling & Platforms** | <img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,androidstudio,arduino,linux&theme=dark" alt="Tooling and Platforms" /> |
-
+  <a href="https://github.com/rahuljaiswal11-max/rahuljaiswal11-max/issues/new?template=telemetry_ping.md"><strong>[ + Run Telemetry Ping ]</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://github.com/rahuljaiswal11-max/rahuljaiswal11-max/issues/new?template=guestbook_sign.md"><strong>[ + Sign Guestbook ]</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://rahuljaiswal11-max.github.io/rahuljaiswal11-max/"><strong>[ Launch 3D Command Center ↗ ]</strong></a>
 </div>
 
 <picture>
@@ -140,32 +150,27 @@ flowchart LR
   <img src="./assets/divider.svg" alt="" width="100%" />
 </picture>
 
-## <a id="-directory-tree"></a>04 // Repository Directory Tree
+## <a id="-overview"></a>03 // Autonomous System Architecture
 
-```text
-rahuljaiswal11-max/
-├── .github/
-│   ├── ISSUE_TEMPLATE/
-│   │   ├── bug_report.md           # Structured bug reporting template
-│   │   └── feature_request.md      # Feature / enhancement proposal template
-│   ├── PULL_REQUEST_TEMPLATE.md    # Review & validation checklist
-│   └── workflows/
-│       ├── ci.yml                  # XML/SVG, Python syntax & link validation
-│       └── stats-update.yml        # Scheduled live API sync & SVG regeneration
-├── assets/
-│   ├── banner-{dark,light}.svg     # Adaptive animated hero banner (+ banner.svg)
-│   ├── divider-{dark,light}.svg    # Minimal animated section divider (+ divider.svg)
-│   ├── progress-{dark,light}.svg   # Language & account KPI telemetry (+ progress.svg)
-│   ├── leetcode-{dark,light}.svg   # Deduplicated DSA breakdown (+ leetcode.svg)
-│   └── footer-{dark,light}.svg     # Closing telemetry bar (+ footer.svg)
-├── data/
-│   └── stats.json                  # Deterministic snapshot from GitHub REST API
-├── scripts/
-│   └── update_readme.py            # Zero-dependency stdlib stats & SVG generator
-├── .gitignore                      # Python / OS / editor ignores
-├── CONTRIBUTING.md                 # Branch naming, commits & PR workflow
-├── LICENSE                         # MIT License
-└── README.md                       # This developer dashboard
+```mermaid
+flowchart LR
+    classDef obs fill:#0D1117,stroke:#38BDF8,stroke-width:1.4px,color:#F8FAFC
+    classDef cyn fill:#09090B,stroke:#22D3EE,stroke-width:1.4px,color:#F8FAFC
+    classDef vio fill:#0D1117,stroke:#818CF8,stroke-width:1.4px,color:#F8FAFC
+
+    subgraph SRC["Live Data Sources"]
+      GH["GitHub REST API"]:::obs
+      LC["LeetCode GraphQL\n(Optional Var)"]:::vio
+      CF["Codeforces REST\n(Optional Var)"]:::vio
+      WK["WakaTime 7d\n(Optional Secret)"]:::vio
+      IO["GitHub Issue-Ops\nPing / Guestbook"]:::cyn
+    end
+
+    SRC --> PY["scripts/update_readme.py\nZero-Dep Python 3 Stdlib"]:::cyn
+    PY --> JSON["data/stats.json\n+ docs/data/stats.json"]:::obs
+    JSON --> SVGs["assets/*-{dark,light}.svg\nStrict XML Validated"]:::obs
+    JSON --> MD["README.md\nAuto-Synced Blocks"]:::obs
+    JSON --> GL["docs/index.html\nThree.js + GLSL 3D HUD"]:::cyn
 ```
 
 <picture>
@@ -174,32 +179,7 @@ rahuljaiswal11-max/
   <img src="./assets/divider.svg" alt="" width="100%" />
 </picture>
 
-## <a id="-usage"></a>05 // Installation &amp; Local Usage
-
-`scripts/update_readme.py` uses **only the Python 3 standard library** — no virtual environment or third-party dependencies required.
-
-```bash
-# 1. Clone the profile dashboard repository
-git clone https://github.com/rahuljaiswal11-max/rahuljaiswal11-max.git
-cd rahuljaiswal11-max
-
-# 2. Fetch live GitHub metrics & regenerate all dark/light SVGs + stats table
-python3 scripts/update_readme.py
-
-# 3. Regenerate SVGs offline from cached data/stats.json
-python3 scripts/update_readme.py --offline
-
-# 4. Run strict XML validation across all SVG assets and snapshot JSON
-python3 scripts/update_readme.py --validate-only
-```
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
-  <img src="./assets/divider.svg" alt="" width="100%" />
-</picture>
-
-## <a id="-telemetry"></a>06 // Live Telemetry &amp; Metrics
+## <a id="-telemetry"></a>04 // Live Codebase Telemetry
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/progress-dark.svg" />
@@ -211,7 +191,6 @@ python3 scripts/update_readme.py --validate-only
 
 <div align="center">
 
-<!-- External live cards (gracefully complement local action-generated SVGs) -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=rahuljaiswal11-max&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=22D3EE&text_color=94A3B8&ring_color=818CF8&rank_icon=github" />
   <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=rahuljaiswal11-max&show_icons=true&hide_border=true&bg_color=F8FAFC&title_color=0284C7&icon_color=0891B2&text_color=475569&ring_color=4F46E5&rank_icon=github" />
@@ -257,13 +236,29 @@ python3 scripts/update_readme.py --validate-only
   <img src="./assets/divider.svg" alt="" width="100%" />
 </picture>
 
-## <a id="-algorithms"></a>07 // Competitive Programming &amp; DSA Module
+## <a id="-activity"></a>05 // 14-Day Commit Velocity &amp; Coding Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/activity-light.svg" />
+  <img src="./assets/activity.svg" alt="14-Day Commit Velocity and Optional WakaTime Activity" width="100%" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img src="./assets/divider.svg" alt="" width="100%" />
+</picture>
+
+## <a id="-algorithms"></a>06 // Multi-Platform DSA &amp; Competitive Programming
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/leetcode-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/leetcode-light.svg" />
-  <img src="./assets/leetcode.svg" alt="Deduplicated DSA and Competitive Programming Telemetry" width="100%" />
+  <img src="./assets/leetcode.svg" alt="Multi-Platform Competitive Programming Telemetry" width="100%" />
 </picture>
+
+<sub>Optional live sync: set Repository Variables <code>LEETCODE_USERNAME</code> and <code>CODEFORCES_HANDLE</code> (plus Secret <code>WAKATIME_API_KEY</code>) in GitHub Settings to enable live GraphQL/REST contest ratings, streaks, and 7-day coding hours.</sub>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
@@ -271,17 +266,20 @@ python3 scripts/update_readme.py --validate-only
   <img src="./assets/divider.svg" alt="" width="100%" />
 </picture>
 
-## <a id="-roadmap"></a>08 // Roadmap &amp; Status
+## <a id="-logs"></a>07 // Recent Cross-Repo Engineering Logs
 
-| Milestone | Scope | Status |
-| :--- | :--- | :---: |
-| **Adaptive Profile Dashboard** | Obsidian / Sky / Cyan / Violet design system, dark/light SVGs, automated sync | `Completed` |
-| **Osteology HUD v1** | Client-side MediaPipe + Three.js GLSL skull overlay, replay & telemetry export | `Completed` |
-| **EyeText AI Prototype** | Multi-stage corneal reflection extraction, Tesseract OCR & Android CameraX app | `Completed` |
-| **100 Days DSA Challenge** | Daily LeetCode & Codeforces problem solving across C++, Java & Python | `In Progress` |
-| **NexText-AI Evaluation** | Expand non-English (Hindi / Hinglish) validation dataset beyond current split | `In Progress` |
-| **SignBridge AI v2** | Broaden gesture classes & sequence modeling beyond 3 static demonstration poses | `Planned` |
-| **Unified Repo Standards** | Roll out CI, issue templates & matching dark/light README headers across flagship repos | `Planned` |
+<!-- LOGS:START -->
+| Date | Repository | Commit | Summary |
+| :---: | :--- | :---: | :--- |
+| `2026-12-27` | [`osteology-hud`](https://github.com/rahuljaiswal11-max/osteology-hud) | [`e1b49fb`](https://github.com/rahuljaiswal11-max/osteology-hud/commit/e1b49fbdd96a5ae216f7e36b6cc50bb91432fb28) | chore: use relative asset base paths for GitHub Pages compatibility |
+| `2026-12-27` | [`osteology-hud`](https://github.com/rahuljaiswal11-max/osteology-hud) | [`b7748a2`](https://github.com/rahuljaiswal11-max/osteology-hud/commit/b7748a2b5fc37ce3e1112d594a83ffe555d47395) | feat(v3): full-body X-ray (skull/hands/torso), 7-gesture hand cursor control, pinch rect sel |
+| `2026-12-27` | [`eyetext-ai`](https://github.com/rahuljaiswal11-max/eyetext-ai) | [`279ccdd`](https://github.com/rahuljaiswal11-max/eyetext-ai/commit/279ccdd12a7661787fca22743b2443eebcc1f947) | feat: simplify Eye Control to pure real-webcam full-website eye cursor (v11, remove AAC/keyb |
+| `2026-12-27` | [`eyetext-ai`](https://github.com/rahuljaiswal11-max/eyetext-ai) | [`0335e20`](https://github.com/rahuljaiswal11-max/eyetext-ai/commit/0335e20d3c9e63dbec52f80d12344de7e6781548) | fix: fix inverted blendshape/pitch gaze axes, add low-confidence freeze, jump clamping, and  |
+| `2026-12-27` | [`100-Days-DSA`](https://github.com/rahuljaiswal11-max/100-Days-DSA) | [`57619b3`](https://github.com/rahuljaiswal11-max/100-Days-DSA/commit/57619b3c569acbbb5f5140395640e55c229102fa) | Time: 0 ms (100.00%) \| Memory: 20.6 MB (35.64%) - LeetSync |
+| `2026-12-27` | [`100-Days-DSA`](https://github.com/rahuljaiswal11-max/100-Days-DSA) | [`b89cdb7`](https://github.com/rahuljaiswal11-max/100-Days-DSA/commit/b89cdb7a32c09c4b6a53cd8a45401e53a66562b9) | Added README.md file for Single Number |
+| `2026-12-26` | [`Codeforces-Solutions`](https://github.com/rahuljaiswal11-max/Codeforces-Solutions) | [`ecf4140`](https://github.com/rahuljaiswal11-max/Codeforces-Solutions/commit/ecf4140721521112b47ce8d53d96aacb8efe720b) | [Syncode] LeetCode/Medium/Find Minimum in Rotated Sorted Array |
+| `2026-12-26` | [`Codeforces-Solutions`](https://github.com/rahuljaiswal11-max/Codeforces-Solutions) | [`2465bf2`](https://github.com/rahuljaiswal11-max/Codeforces-Solutions/commit/2465bf2701641492c884fce1529c4ddb61321424) | [Syncode] LeetCode/Medium/Search in Rotated Sorted Array |
+<!-- LOGS:END -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
@@ -289,15 +287,67 @@ python3 scripts/update_readme.py --validate-only
   <img src="./assets/divider.svg" alt="" width="100%" />
 </picture>
 
-## <a id="-contributing"></a>09 // Contributing &amp; License
+## <a id="-stack"></a>08 // Tech Stack Matrix
 
-Contributions, layout refinements, and telemetry parser improvements are welcome.
+<div align="center">
 
-1. Fork this repository and create a branch (`feat/svg-polish`, `fix/api-dedupe`, `docs/roadmap`).
-2. Follow [Conventional Commits](https://www.conventionalcommits.org/) and run `python3 scripts/update_readme.py --validate-only` before pushing.
-3. Open a Pull Request using the [PR template](./.github/PULL_REQUEST_TEMPLATE.md). Full guidelines live in [CONTRIBUTING.md](./CONTRIBUTING.md).
+| Category | Technologies |
+| :--- | :--- |
+| **Languages** | <img src="https://skillicons.dev/icons?i=py,ts,js,cpp,java,kotlin,html,css&theme=dark" alt="Languages" /> |
+| **Frontend, 3D &amp; AR** | <img src="https://skillicons.dev/icons?i=react,vite,tailwind,threejs&theme=dark" alt="Frontend and 3D" /> |
+| **Vision, ML &amp; Backend** | <img src="https://skillicons.dev/icons?i=opencv,sklearn,fastapi,sqlite&theme=dark" alt="Vision, ML and Backend" /> |
+| **Tooling &amp; Platforms** | <img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,androidstudio,arduino,linux&theme=dark" alt="Tooling and Platforms" /> |
 
-Released under the **[MIT License](./LICENSE)** · Copyright &copy; 2026 Rahul Jaiswal.
+</div>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img src="./assets/divider.svg" alt="" width="100%" />
+</picture>
+
+## <a id="-usage"></a>09 // Directory Tree &amp; Local Usage
+
+```text
+rahuljaiswal11-max/
+├── .github/
+│   ├── ISSUE_TEMPLATE/             # bug_report, feature_request, telemetry_ping, guestbook_sign
+│   ├── PULL_REQUEST_TEMPLATE.md    # Review & XML/link validation checklist
+│   └── workflows/
+│       ├── ci.yml                  # Strict SVG XML, JSON mirrors & local link checks
+│       ├── interactive-hud.yml     # Safe Issue-Ops ping/guestbook updater
+│       ├── pages.yml               # GitHub Pages deployment for docs/ 3D HUD
+│       └── stats-update.yml        # Scheduled multi-platform API sync & SVG rebuild
+├── assets/                         # 33 dark/light adaptive animated SVGs (banner, preview cards, activity, guestbook, leetcode...)
+├── data/stats.json                 # Canonical telemetry + Issue-Ops interaction buffer
+├── docs/
+│   ├── index.html                  # Zero-build Three.js + GLSL 3D Command Center
+│   └── data/stats.json             # Mirrored snapshot for GitHub Pages
+├── scripts/
+│   ├── handle_issue_ops.py         # Strictly sanitized Issue-Ops state updater
+│   └── update_readme.py            # Zero-dependency stdlib multi-platform generator
+├── CONTRIBUTING.md
+├── LICENSE                         # MIT License
+└── README.md
+```
+
+```bash
+# Sync live GitHub (+ optional LeetCode/Codeforces/WakaTime) & rebuild all SVGs
+python3 scripts/update_readme.py
+
+# Regenerate SVGs offline from cached data/stats.json
+python3 scripts/update_readme.py --offline
+
+# Validate strict XML across all SVGs, JSON mirrors, and docs/index.html
+python3 scripts/update_readme.py --validate-only
+
+# Preview the Three.js 3D Command Center locally
+python3 -m http.server 8080 --directory docs
+```
+
+## <a id="-contributing"></a>10 // Contributing &amp; License
+
+See [CONTRIBUTING.md](./CONTRIBUTING.md) and the [PR template](./.github/PULL_REQUEST_TEMPLATE.md). Released under the **[MIT License](./LICENSE)** &copy; 2026 Rahul Jaiswal.
 
 <br />
 

@@ -1,0 +1,360 @@
+{
+  "username": "rahuljaiswal11-max",
+  "name": "Rahul Jaiswal",
+  "followers": 0,
+  "following": 0,
+  "public_repos_total": 11,
+  "project_repos": 10,
+  "total_stars": 3,
+  "total_forks": 1,
+  "total_commits": 128,
+  "total_code_bytes": 1174001,
+  "latest_push": "2026-12-27",
+  "created_at": "2026-04",
+  "pages_url": "https://rahuljaiswal11-max.github.io/rahuljaiswal11-max/",
+  "languages": [
+    {
+      "name": "Python",
+      "bytes": 535902,
+      "pct": 45.65
+    },
+    {
+      "name": "TypeScript",
+      "bytes": 257164,
+      "pct": 21.9
+    },
+    {
+      "name": "JavaScript",
+      "bytes": 211245,
+      "pct": 17.99
+    },
+    {
+      "name": "HTML",
+      "bytes": 84948,
+      "pct": 7.24
+    },
+    {
+      "name": "CSS",
+      "bytes": 48366,
+      "pct": 4.12
+    },
+    {
+      "name": "C++",
+      "bytes": 18492,
+      "pct": 1.58
+    },
+    {
+      "name": "Kotlin",
+      "bytes": 10795,
+      "pct": 0.92
+    },
+    {
+      "name": "Java",
+      "bytes": 5836,
+      "pct": 0.5
+    },
+    {
+      "name": "PowerShell",
+      "bytes": 662,
+      "pct": 0.06
+    },
+    {
+      "name": "Batchfile",
+      "bytes": 591,
+      "pct": 0.05
+    }
+  ],
+  "dsa": {
+    "unique_total": 33,
+    "difficulty": {
+      "easy": 23,
+      "medium": 8,
+      "hard": 1,
+      "basic": 1
+    },
+    "sources": {
+      "Codeforces-Solutions": {
+        "total": 21,
+        "easy": 13,
+        "medium": 6,
+        "hard": 1,
+        "basic": 1,
+        "max_streak": 5
+      },
+      "DSA": {
+        "total": 4,
+        "easy": 3,
+        "medium": 1,
+        "hard": 0,
+        "basic": 0,
+        "max_streak": 4
+      },
+      "100-Days-DSA": {
+        "folders": 28,
+        "languages": {
+          "C++": 18,
+          "Java": 6,
+          "Python": 4
+        }
+      }
+    },
+    "dsa100_languages": {
+      "C++": 18,
+      "Java": 6,
+      "Python": 4
+    },
+    "dsa100_folders": 28
+  },
+  "platforms": {
+    "leetcode": {
+      "configured": false,
+      "handle": "",
+      "status": "UNLINKED"
+    },
+    "codeforces": {
+      "configured": false,
+      "handle": "",
+      "status": "UNLINKED"
+    },
+    "wakatime": {
+      "configured": false,
+      "status": "UNLINKED",
+      "total_seconds": 0,
+      "languages": []
+    }
+  },
+  "commit_velocity_14d": [
+    {
+      "date": "2026-12-14",
+      "commits": 0
+    },
+    {
+      "date": "2026-12-15",
+      "commits": 0
+    },
+    {
+      "date": "2026-12-16",
+      "commits": 0
+    },
+    {
+      "date": "2026-12-17",
+      "commits": 0
+    },
+    {
+      "date": "2026-12-18",
+      "commits": 0
+    },
+    {
+      "date": "2026-12-19",
+      "commits": 0
+    },
+    {
+      "date": "2026-12-20",
+      "commits": 0
+    },
+    {
+      "date": "2026-12-21",
+      "commits": 0
+    },
+    {
+      "date": "2026-12-22",
+      "commits": 4
+    },
+    {
+      "date": "2026-12-23",
+      "commits": 2
+    },
+    {
+      "date": "2026-12-24",
+      "commits": 0
+    },
+    {
+      "date": "2026-12-25",
+      "commits": 4
+    },
+    {
+      "date": "2026-12-26",
+      "commits": 11
+    },
+    {
+      "date": "2026-12-27",
+      "commits": 15
+    }
+  ],
+  "recent_logs": [
+    {
+      "repo": "osteology-hud",
+      "sha": "e1b49fb",
+      "date": "2026-12-27",
+      "message": "chore: use relative asset base paths for GitHub Pages compatibility",
+      "url": "https://github.com/rahuljaiswal11-max/osteology-hud/commit/e1b49fbdd96a5ae216f7e36b6cc50bb91432fb28"
+    },
+    {
+      "repo": "osteology-hud",
+      "sha": "b7748a2",
+      "date": "2026-12-27",
+      "message": "feat(v3): full-body X-ray (skull/hands/torso), 7-gesture hand cursor control, pinch rect sel",
+      "url": "https://github.com/rahuljaiswal11-max/osteology-hud/commit/b7748a2b5fc37ce3e1112d594a83ffe555d47395"
+    },
+    {
+      "repo": "eyetext-ai",
+      "sha": "279ccdd",
+      "date": "2026-12-27",
+      "message": "feat: simplify Eye Control to pure real-webcam full-website eye cursor (v11, remove AAC/keyb",
+      "url": "https://github.com/rahuljaiswal11-max/eyetext-ai/commit/279ccdd12a7661787fca22743b2443eebcc1f947"
+    },
+    {
+      "repo": "eyetext-ai",
+      "sha": "0335e20",
+      "date": "2026-12-27",
+      "message": "fix: fix inverted blendshape/pitch gaze axes, add low-confidence freeze, jump clamping, and ",
+      "url": "https://github.com/rahuljaiswal11-max/eyetext-ai/commit/0335e20d3c9e63dbec52f80d12344de7e6781548"
+    },
+    {
+      "repo": "100-Days-DSA",
+      "sha": "57619b3",
+      "date": "2026-12-27",
+      "message": "Time: 0 ms (100.00%) | Memory: 20.6 MB (35.64%) - LeetSync",
+      "url": "https://github.com/rahuljaiswal11-max/100-Days-DSA/commit/57619b3c569acbbb5f5140395640e55c229102fa"
+    },
+    {
+      "repo": "100-Days-DSA",
+      "sha": "b89cdb7",
+      "date": "2026-12-27",
+      "message": "Added README.md file for Single Number",
+      "url": "https://github.com/rahuljaiswal11-max/100-Days-DSA/commit/b89cdb7a32c09c4b6a53cd8a45401e53a66562b9"
+    },
+    {
+      "repo": "Codeforces-Solutions",
+      "sha": "ecf4140",
+      "date": "2026-12-26",
+      "message": "[Syncode] LeetCode/Medium/Find Minimum in Rotated Sorted Array",
+      "url": "https://github.com/rahuljaiswal11-max/Codeforces-Solutions/commit/ecf4140721521112b47ce8d53d96aacb8efe720b"
+    },
+    {
+      "repo": "Codeforces-Solutions",
+      "sha": "2465bf2",
+      "date": "2026-12-26",
+      "message": "[Syncode] LeetCode/Medium/Search in Rotated Sorted Array",
+      "url": "https://github.com/rahuljaiswal11-max/Codeforces-Solutions/commit/2465bf2701641492c884fce1529c4ddb61321424"
+    }
+  ],
+  "interactions": {
+    "telemetry_pings": 0,
+    "last_ping_at": "",
+    "last_ping_by": "",
+    "guestbook": []
+  },
+  "repositories": [
+    {
+      "name": "100-Days-DSA",
+      "description": "My 100 Days DSA Challenge \u2013 LeetCode & Codeforces solutions",
+      "url": "https://github.com/rahuljaiswal11-max/100-Days-DSA",
+      "primary_language": "C++",
+      "stars": 0,
+      "forks": 0,
+      "commits": 64,
+      "size_kb": 82,
+      "pushed_at": "2026-12-27"
+    },
+    {
+      "name": "eyetext-ai",
+      "description": "Face & Corneal Vision Studio \u2014 Live 478-point Red-Lock face tracking, 3D binocular vergence, 6x burst SNR stacking, corneal OCR (100% benchmark), Android app & VS Code setup.",
+      "url": "https://github.com/rahuljaiswal11-max/eyetext-ai",
+      "primary_language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "commits": 18,
+      "size_kb": 45675,
+      "pushed_at": "2026-12-27"
+    },
+    {
+      "name": "osteology-hud",
+      "description": "Real-time AR/HUD Facial Osteology & Computer Vision Telemetry Bench (React, TypeScript, Three.js, MediaPipe + optional OpenCV FastAPI service). Non-diagnostic RGB vision research app.",
+      "url": "https://github.com/rahuljaiswal11-max/osteology-hud",
+      "primary_language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "commits": 6,
+      "size_kb": 1943,
+      "pushed_at": "2026-12-27"
+    },
+    {
+      "name": "Codeforces-Solutions",
+      "description": "",
+      "url": "https://github.com/rahuljaiswal11-max/Codeforces-Solutions",
+      "primary_language": "C++",
+      "stars": 0,
+      "forks": 0,
+      "commits": 24,
+      "size_kb": 57,
+      "pushed_at": "2026-12-26"
+    },
+    {
+      "name": "NexText-AI",
+      "description": "Multilingual SMS Spam Detection using Machine Learning, Python and Streamlit.",
+      "url": "https://github.com/rahuljaiswal11-max/NexText-AI",
+      "primary_language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "commits": 2,
+      "size_kb": 1360,
+      "pushed_at": "2026-12-12"
+    },
+    {
+      "name": "Test-Aircanvas-project-3",
+      "description": "",
+      "url": "https://github.com/rahuljaiswal11-max/Test-Aircanvas-project-3",
+      "primary_language": "Python",
+      "stars": 1,
+      "forks": 0,
+      "commits": 7,
+      "size_kb": 727,
+      "pushed_at": "2026-12-05"
+    },
+    {
+      "name": "DSA",
+      "description": "Auto-synced DSA solutions using Syncode",
+      "url": "https://github.com/rahuljaiswal11-max/DSA",
+      "primary_language": "Java",
+      "stars": 0,
+      "forks": 0,
+      "commits": 5,
+      "size_kb": 8,
+      "pushed_at": "2026-09-14"
+    },
+    {
+      "name": "Obstacle_Avoiding_Robot",
+      "description": "",
+      "url": "https://github.com/rahuljaiswal11-max/Obstacle_Avoiding_Robot",
+      "primary_language": "C++",
+      "stars": 1,
+      "forks": 1,
+      "commits": 1,
+      "size_kb": 3360,
+      "pushed_at": "2026-04-29"
+    },
+    {
+      "name": "rahul-demo",
+      "description": "This is my first project",
+      "url": "https://github.com/rahuljaiswal11-max/rahul-demo",
+      "primary_language": "\u2014",
+      "stars": 1,
+      "forks": 0,
+      "commits": 0,
+      "size_kb": 0,
+      "pushed_at": "2026-04-17"
+    },
+    {
+      "name": "rahul-demo1",
+      "description": "this is my second projects",
+      "url": "https://github.com/rahuljaiswal11-max/rahul-demo1",
+      "primary_language": "\u2014",
+      "stars": 0,
+      "forks": 0,
+      "commits": 1,
+      "size_kb": 0,
+      "pushed_at": "2026-04-17"
+    }
+  ]
+}

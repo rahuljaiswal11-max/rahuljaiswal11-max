@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 198" width="100%" role="img" aria-label="NexText-AI Preview Card">
+  <defs>
+    <pattern id="pg-ml-light" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#CBD5E1" stroke-width="0.6" stroke-opacity="0.35"/>
+    </pattern>
+  </defs>
+  <rect x="4" y="4" width="572" height="190" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="4" y="4" width="572" height="190" rx="14" fill="url(#pg-ml-light)"/>
+  <rect x="28" y="4" width="68" height="2.5" rx="1.25" fill="#059669"/>
+  <text x="28" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.6" fill="#059669">MULTILINGUAL NLP</text>
+  <text x="28" y="82" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="28" font-weight="800" fill="#0F172A">NexText-AI</text>
+  <text x="28" y="114" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" fill="#475569">EN / HI / Hinglish spam classifier</text>
+  <rect x="28" y="140" width="154" height="28" rx="6" fill="#F1F5F9" stroke="#059669" stroke-width="1"/>
+  <text x="105" y="158" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#059669">INSPECT SYSTEM ↗</text>
+  <rect x="404" y="68" width="128" height="14" rx="4" fill="#E2E8F0"/><rect x="404" y="68" width="124" height="14" rx="4" fill="#059669"/><rect x="404" y="96" width="128" height="14" rx="4" fill="#E2E8F0"/><rect x="404" y="96" width="113" height="14" rx="4" fill="#059669"/><rect x="404" y="124" width="128" height="14" rx="4" fill="#E2E8F0"/><rect x="404" y="124" width="106" height="14" rx="4" fill="#4F46E5"/><text x="468" y="162" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="9" fill="#059669">97.25% TEST ACC</text>
+</svg>

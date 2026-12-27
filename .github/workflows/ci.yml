@@ -23,8 +23,16 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Check Python syntax
-        run: python3 -m py_compile scripts/update_readme.py
+      - name: Check Python syntax & Issue-Ops sanitization
+        run: |
+          python3 -m py_compile scripts/update_readme.py scripts/handle_issue_ops.py
+          python3 -c '
+          import sys; sys.path.insert(0, "scripts")
+          import handle_issue_ops as h
+          assert h.sanitize_handle("@octo-cat") == "octo-cat"
+          assert h.sanitize_handle("bad<script>user") == "anonymous"
+          assert "<script>" not in h.sanitize_message("hi <script>x</script> https://evil.test")
+          '
 
       - name: Validate stats JSON and SVG XML
         run: python3 scripts/update_readme.py --validate-only
