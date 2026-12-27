@@ -1,0 +1,45 @@
+name: CI Validation
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check Python syntax
+        run: python3 -m py_compile scripts/update_readme.py
+
+      - name: Validate stats JSON and SVG XML
+        run: python3 scripts/update_readme.py --validate-only
+
+      - name: Verify local README links and asset references
+        run: |
+          python3 - <<'PY'
+          import re
+          from pathlib import Path
+
+          readme = Path("README.md").read_text(encoding="utf-8")
+          refs = set(re.findall(r'(?:src|srcset|href)="(\./[^"#]+)"', readme))
+          refs |= set(re.findall(r'\]\((\./[^)#]+)\)', readme))
+          missing = sorted(r for r in refs if not Path(r[2:]).exists())
+          if missing:
+              raise SystemExit(f"Missing local references in README.md: {missing}")
+          print(f"Verified {len(refs)} local README links/assets.")
+          PY

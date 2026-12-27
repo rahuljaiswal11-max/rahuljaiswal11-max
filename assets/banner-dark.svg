@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 310" width="100%" role="img" aria-label="Rahul Jaiswal — Developer Dashboard Banner">
+  <defs>
+    <linearGradient id="bg-dark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#09090B"/>
+      <stop offset="55%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#09090B"/>
+    </linearGradient>
+    <linearGradient id="accent-dark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+    <radialGradient id="glow-l-dark" cx="0.18" cy="0.22" r="0.52">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-r-dark" cx="0.86" cy="0.72" r="0.48">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid-dark" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="0.8" stroke-opacity="0.35"/>
+    </pattern>
+    <linearGradient id="scan-dark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="frame-dark">
+      <rect x="8" y="8" width="1184" height="294" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame-dark)">
+    <rect width="1200" height="310" fill="url(#bg-dark)"/>
+    <rect width="1200" height="310" fill="url(#grid-dark)"/>
+    <rect width="1200" height="310" fill="url(#glow-l-dark)"/>
+    <rect width="1200" height="310" fill="url(#glow-r-dark)"/>
+
+    <!-- Subtle radar / crosshair geometry on right -->
+    <g transform="translate(1048, 162)" opacity="0.55">
+      <circle r="92" fill="none" stroke="#38BDF8" stroke-width="0.9" stroke-opacity="0.3" stroke-dasharray="4 8">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="42s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="66" fill="none" stroke="#818CF8" stroke-width="0.9" stroke-opacity="0.35" stroke-dasharray="2 10">
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="28s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="38" fill="none" stroke="#22D3EE" stroke-width="1" stroke-opacity="0.45"/>
+      <line x1="-104" y1="0" x2="104" y2="0" stroke="#1E293B" stroke-width="0.8"/>
+      <line x1="0" y1="-104" x2="0" y2="104" stroke="#1E293B" stroke-width="0.8"/>
+      <polygon points="0,-14 12,7 -12,7" fill="none" stroke="#22D3EE" stroke-width="1.2" opacity="0.85"/>
+      <circle r="4" fill="#22D3EE">
+        <animate attributeName="r" values="3;5.5;3" dur="2.8s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="1;0.45;1" dur="2.8s" repeatCount="indefinite"/>
+      </circle>
+      <text x="0" y="114" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" letter-spacing="1.4" fill="#64748B">TELEMETRY LOCK</text>
+    </g>
+
+    <!-- Animated top beam -->
+    <rect x="-360" y="8" width="360" height="2.5" fill="url(#scan-dark)">
+      <animate attributeName="x" from="-360" to="1200" dur="5.2s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Outer glassmorphic border -->
+  <rect x="8.5" y="8.5" width="1183" height="293" rx="18" fill="none" stroke="#1F2937" stroke-width="1.2"/>
+
+  <!-- Precision corner L-brackets -->
+  <path d="M 28 46 L 28 28 L 46 28" fill="none" stroke="#38BDF8" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 1154 28 L 1172 28 L 1172 46" fill="none" stroke="#22D3EE" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 28 264 L 28 282 L 46 282" fill="none" stroke="#818CF8" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 1154 282 L 1172 282 L 1172 264" fill="none" stroke="#38BDF8" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Top telemetry status line -->
+  <g transform="translate(56, 56)">
+    <circle cx="5" cy="-4" r="4" fill="#34D399">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.1s" repeatCount="indefinite"/>
+    </circle>
+    <text x="18" y="0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.8" fill="#94A3B8">SYS.ONLINE  //  RAHULJAISWAL11-MAX  //  ACTIVE SINCE APR 2026</text>
+  </g>
+
+  <!-- Top-right sync stamp -->
+  <text x="1144" y="56" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.4" fill="#64748B">LAST PUSH · 2026-12-27</text>
+
+  <!-- Accent hairline -->
+  <rect x="56" y="76" width="840" height="1" fill="url(#accent-dark)" opacity="0.5"/>
+
+  <!-- Hero title -->
+  <text x="56" y="148" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="56" font-weight="800" letter-spacing="-1.2" fill="#F8FAFC">Rahul Jaiswal<tspan fill="url(#accent-dark)">.</tspan></text>
+
+  <!-- Geometric tagline -->
+  <text x="56" y="184" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="600" letter-spacing="2.2" fill="#38BDF8">COMPUTER VISION  <tspan fill="#64748B">·</tspan>  AR / HUD SYSTEMS  <tspan fill="#64748B">·</tspan>  APPLIED ML  <tspan fill="#64748B">·</tspan>  ALGORITHMS</text>
+  <text x="56" y="208" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#94A3B8">Engineering real-time facial telemetry, corneal OCR, multilingual ML pipelines &amp; clean C++/Java/Python solutions.</text>
+
+  <!-- Live telemetry chips -->
+  
+    <g transform="translate(56, 228)">
+      <rect width="146" height="40" rx="8" fill="#0F172A" fill-opacity="0.92" stroke="#1E293B" stroke-width="1"/>
+      <rect x="0" y="10" width="2.5" height="20" rx="1.25" fill="#38BDF8" opacity="0.9"/>
+      <text x="14" y="16" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" font-weight="600" letter-spacing="1.2" fill="#64748B">REPOS</text>
+      <text x="14" y="31" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.4" fill="#F8FAFC">10 PROJECTS</text>
+    </g>
+    <g transform="translate(214, 228)">
+      <rect width="148" height="40" rx="8" fill="#0F172A" fill-opacity="0.92" stroke="#1E293B" stroke-width="1"/>
+      <rect x="0" y="10" width="2.5" height="20" rx="1.25" fill="#22D3EE" opacity="0.9"/>
+      <text x="14" y="16" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" font-weight="600" letter-spacing="1.2" fill="#64748B">COMMITS</text>
+      <text x="14" y="31" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.4" fill="#F8FAFC">128 TOTAL</text>
+    </g>
+    <g transform="translate(374, 228)">
+      <rect width="138" height="40" rx="8" fill="#0F172A" fill-opacity="0.92" stroke="#1E293B" stroke-width="1"/>
+      <rect x="0" y="10" width="2.5" height="20" rx="1.25" fill="#818CF8" opacity="0.9"/>
+      <text x="14" y="16" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" font-weight="600" letter-spacing="1.2" fill="#64748B">DSA</text>
+      <text x="14" y="31" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.4" fill="#F8FAFC">33 UNIQUE</text>
+    </g>
+    <g transform="translate(524, 228)">
+      <rect width="154" height="40" rx="8" fill="#0F172A" fill-opacity="0.92" stroke="#1E293B" stroke-width="1"/>
+      <rect x="0" y="10" width="2.5" height="20" rx="1.25" fill="#34D399" opacity="0.9"/>
+      <text x="14" y="16" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" font-weight="600" letter-spacing="1.2" fill="#64748B">CODEBASE</text>
+      <text x="14" y="31" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.4" fill="#F8FAFC">1.17 MB</text>
+    </g>
+    <g transform="translate(690, 228)">
+      <rect width="212" height="40" rx="8" fill="#0F172A" fill-opacity="0.92" stroke="#1E293B" stroke-width="1"/>
+      <rect x="0" y="10" width="2.5" height="20" rx="1.25" fill="#38BDF8" opacity="0.9"/>
+      <text x="14" y="16" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" font-weight="600" letter-spacing="1.2" fill="#64748B">STACK</text>
+      <text x="14" y="31" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.4" fill="#F8FAFC">PY · TS · JS · C++ · KT</text>
+    </g>
+</svg>
