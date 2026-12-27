@@ -7,6 +7,7 @@ on:
 permissions:
   contents: write
   issues: write
+  actions: write
 
 concurrency:
   group: interactive-hud-issue-ops
@@ -54,6 +55,11 @@ jobs:
           git add data/stats.json docs/data/stats.json assets/ README.md
           git commit -m "chore(hud): ${{ steps.ops.outputs.action }} (#${{ steps.ops.outputs.ping_count }}) [skip ci]"
           git push
+
+      - name: Trigger 3D HUD Pages rebuild
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow run pages.yml --ref main || true
 
       - name: Post confirmation & close issue
         env:
