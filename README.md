@@ -212,20 +212,20 @@ flowchart LR
 <br />
 
 <!-- STATS:START -->
-> **Verified Snapshot (`2026-12-27`):** `10` project repositories · `128` total commits · `1.17 MB` across `10` languages · `33` unique DSA problems (`23` Easy / `8` Medium / `1` Hard / `1` CF Basic)
+> **Verified Snapshot (`2026-12-28`):** `10` project repositories · `133` total commits · `1.22 MB` across `10` languages · `34` unique DSA problems (`23` Easy / `8` Medium / `2` Hard / `1` CF Basic)
 
 | Repository | Primary | Commits | Stars | Forks | Last Push |
 | :--- | :--- | :---: | :---: | :---: | :---: |
-| [`100-Days-DSA`](https://github.com/rahuljaiswal11-max/100-Days-DSA) | `C++` | 64 | 0 | 0 | `2026-12-27` |
-| [`eyetext-ai`](https://github.com/rahuljaiswal11-max/eyetext-ai) | `JavaScript` | 18 | 0 | 0 | `2026-12-27` |
-| [`osteology-hud`](https://github.com/rahuljaiswal11-max/osteology-hud) | `TypeScript` | 6 | 0 | 0 | `2026-12-27` |
-| [`Codeforces-Solutions`](https://github.com/rahuljaiswal11-max/Codeforces-Solutions) | `C++` | 24 | 0 | 0 | `2026-12-26` |
-| [`NexText-AI`](https://github.com/rahuljaiswal11-max/NexText-AI) | `Python` | 2 | 0 | 0 | `2026-12-12` |
+| [`100-Days-DSA`](https://github.com/rahuljaiswal11-max/100-Days-DSA) | `C++` | 66 | 1 | 0 | `2026-12-28` |
+| [`Codeforces-Solutions`](https://github.com/rahuljaiswal11-max/Codeforces-Solutions) | `C++` | 25 | 1 | 0 | `2026-12-28` |
+| [`eyetext-ai`](https://github.com/rahuljaiswal11-max/eyetext-ai) | `Python` | 19 | 1 | 0 | `2026-12-27` |
+| [`osteology-hud`](https://github.com/rahuljaiswal11-max/osteology-hud) | `TypeScript` | 7 | 1 | 0 | `2026-12-27` |
+| [`NexText-AI`](https://github.com/rahuljaiswal11-max/NexText-AI) | `Python` | 2 | 1 | 0 | `2026-12-12` |
 | [`Test-Aircanvas-project-3`](https://github.com/rahuljaiswal11-max/Test-Aircanvas-project-3) | `Python` | 7 | 1 | 0 | `2026-12-05` |
-| [`DSA`](https://github.com/rahuljaiswal11-max/DSA) | `Java` | 5 | 0 | 0 | `2026-09-14` |
+| [`DSA`](https://github.com/rahuljaiswal11-max/DSA) | `Java` | 5 | 1 | 0 | `2026-09-14` |
 | [`Obstacle_Avoiding_Robot`](https://github.com/rahuljaiswal11-max/Obstacle_Avoiding_Robot) | `C++` | 1 | 1 | 1 | `2026-04-29` |
+| [`rahul-demo1`](https://github.com/rahuljaiswal11-max/rahul-demo1) | `—` | 1 | 1 | 0 | `2026-04-17` |
 | [`rahul-demo`](https://github.com/rahuljaiswal11-max/rahul-demo) | `—` | 0 | 1 | 0 | `2026-04-17` |
-| [`rahul-demo1`](https://github.com/rahuljaiswal11-max/rahul-demo1) | `—` | 1 | 0 | 0 | `2026-04-17` |
 <!-- STATS:END -->
 
 </details>
@@ -271,14 +271,14 @@ flowchart LR
 <!-- LOGS:START -->
 | Date | Repository | Commit | Summary |
 | :---: | :--- | :---: | :--- |
+| `2026-12-28` | [`100-Days-DSA`](https://github.com/rahuljaiswal11-max/100-Days-DSA) | [`33306ea`](https://github.com/rahuljaiswal11-max/100-Days-DSA/commit/33306ea65c888ed57bef2f65e584f45c2406ffa6) | Time: 2 ms (79.79%) \| Memory: 11.3 MB (77.75%) - LeetSync |
+| `2026-12-28` | [`100-Days-DSA`](https://github.com/rahuljaiswal11-max/100-Days-DSA) | [`4ed61c2`](https://github.com/rahuljaiswal11-max/100-Days-DSA/commit/4ed61c288c116da1a755026981abea5563dd6d95) | Added README.md file for Minimum Window Substring |
+| `2026-12-28` | [`Codeforces-Solutions`](https://github.com/rahuljaiswal11-max/Codeforces-Solutions) | [`7e7fb41`](https://github.com/rahuljaiswal11-max/Codeforces-Solutions/commit/7e7fb4176b4880c8829c7de83005bd4c1d154cc3) | [Syncode] LeetCode/Hard/Minimum Window Substring |
+| `2026-12-27` | [`osteology-hud`](https://github.com/rahuljaiswal11-max/osteology-hud) | [`e8418d4`](https://github.com/rahuljaiswal11-max/osteology-hud/commit/e8418d482f02329a4e7b0a8a0c7dbfa3893369f5) | feat: add adaptive developer dashboard, SVG telemetry, templates, and CI (#1) |
 | `2026-12-27` | [`osteology-hud`](https://github.com/rahuljaiswal11-max/osteology-hud) | [`e1b49fb`](https://github.com/rahuljaiswal11-max/osteology-hud/commit/e1b49fbdd96a5ae216f7e36b6cc50bb91432fb28) | chore: use relative asset base paths for GitHub Pages compatibility |
-| `2026-12-27` | [`osteology-hud`](https://github.com/rahuljaiswal11-max/osteology-hud) | [`b7748a2`](https://github.com/rahuljaiswal11-max/osteology-hud/commit/b7748a2b5fc37ce3e1112d594a83ffe555d47395) | feat(v3): full-body X-ray (skull/hands/torso), 7-gesture hand cursor control, pinch rect sel |
+| `2026-12-27` | [`eyetext-ai`](https://github.com/rahuljaiswal11-max/eyetext-ai) | [`f7abcbb`](https://github.com/rahuljaiswal11-max/eyetext-ai/commit/f7abcbbeb2f3d00129ba82c4217fa3b5527e6ad8) | feat: add adaptive developer dashboard, benchmark SVGs, and templates (#2) |
 | `2026-12-27` | [`eyetext-ai`](https://github.com/rahuljaiswal11-max/eyetext-ai) | [`279ccdd`](https://github.com/rahuljaiswal11-max/eyetext-ai/commit/279ccdd12a7661787fca22743b2443eebcc1f947) | feat: simplify Eye Control to pure real-webcam full-website eye cursor (v11, remove AAC/keyb |
-| `2026-12-27` | [`eyetext-ai`](https://github.com/rahuljaiswal11-max/eyetext-ai) | [`0335e20`](https://github.com/rahuljaiswal11-max/eyetext-ai/commit/0335e20d3c9e63dbec52f80d12344de7e6781548) | fix: fix inverted blendshape/pitch gaze axes, add low-confidence freeze, jump clamping, and  |
-| `2026-12-27` | [`100-Days-DSA`](https://github.com/rahuljaiswal11-max/100-Days-DSA) | [`57619b3`](https://github.com/rahuljaiswal11-max/100-Days-DSA/commit/57619b3c569acbbb5f5140395640e55c229102fa) | Time: 0 ms (100.00%) \| Memory: 20.6 MB (35.64%) - LeetSync |
-| `2026-12-27` | [`100-Days-DSA`](https://github.com/rahuljaiswal11-max/100-Days-DSA) | [`b89cdb7`](https://github.com/rahuljaiswal11-max/100-Days-DSA/commit/b89cdb7a32c09c4b6a53cd8a45401e53a66562b9) | Added README.md file for Single Number |
 | `2026-12-26` | [`Codeforces-Solutions`](https://github.com/rahuljaiswal11-max/Codeforces-Solutions) | [`ecf4140`](https://github.com/rahuljaiswal11-max/Codeforces-Solutions/commit/ecf4140721521112b47ce8d53d96aacb8efe720b) | [Syncode] LeetCode/Medium/Find Minimum in Rotated Sorted Array |
-| `2026-12-26` | [`Codeforces-Solutions`](https://github.com/rahuljaiswal11-max/Codeforces-Solutions) | [`2465bf2`](https://github.com/rahuljaiswal11-max/Codeforces-Solutions/commit/2465bf2701641492c884fce1529c4ddb61321424) | [Syncode] LeetCode/Medium/Search in Rotated Sorted Array |
 <!-- LOGS:END -->
 
 <picture>

@@ -12,65 +12,65 @@
   <text x="696" y="46" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#64748B">EXCL. PROFILE REPO</text>
   <text x="40" y="66" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#94A3B8">Byte-weighted source distribution across all 10 engineering repositories</text>
   <rect x="40" y="82" width="656" height="12" rx="6" fill="#1E293B"/>
-  <g clip-path="url(#stack-clip-dark)"><rect x="40.0" y="82" width="299.4" height="12" fill="#38BDF8"/><rect x="339.4" y="82" width="143.7" height="12" fill="#22D3EE"/><rect x="483.1" y="82" width="118.0" height="12" fill="#FBBF24"/><rect x="601.2" y="82" width="47.5" height="12" fill="#FB7185"/><rect x="648.6" y="82" width="27.0" height="12" fill="#818CF8"/><rect x="675.7" y="82" width="10.3" height="12" fill="#34D399"/></g>
+  <g clip-path="url(#stack-clip-dark)"><rect x="40.0" y="82" width="312.2" height="12" fill="#38BDF8"/><rect x="352.2" y="82" width="138.6" height="12" fill="#22D3EE"/><rect x="490.7" y="82" width="113.8" height="12" fill="#FBBF24"/><rect x="604.6" y="82" width="45.8" height="12" fill="#FB7185"/><rect x="650.3" y="82" width="26.1" height="12" fill="#818CF8"/><rect x="676.4" y="82" width="10.0" height="12" fill="#34D399"/></g>
   
     <g transform="translate(40, 122)">
       <circle cx="5" cy="5" r="4" fill="#38BDF8"/>
       <text x="18" y="9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#F8FAFC">Python</text>
       <rect x="128" y="1" width="360" height="8" rx="4" fill="#1E293B"/>
-      <rect x="128" y="1" width="164.3" height="8" rx="4" fill="#38BDF8">
-        <animate attributeName="width" from="0" to="164.3" dur="0.9s" begin="0.00s" fill="freeze"/>
+      <rect x="128" y="1" width="171.3" height="8" rx="4" fill="#38BDF8">
+        <animate attributeName="width" from="0" to="171.3" dur="0.9s" begin="0.00s" fill="freeze"/>
       </rect>
-      <text x="656" y="9" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#94A3B8">45.65% · 535.9 KB</text>
+      <text x="656" y="9" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#94A3B8">47.59% · 579.4 KB</text>
     </g>
     <g transform="translate(40, 150)">
       <circle cx="5" cy="5" r="4" fill="#22D3EE"/>
       <text x="18" y="9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#F8FAFC">TypeScript</text>
       <rect x="128" y="1" width="360" height="8" rx="4" fill="#1E293B"/>
-      <rect x="128" y="1" width="78.8" height="8" rx="4" fill="#22D3EE">
-        <animate attributeName="width" from="0" to="78.8" dur="0.9s" begin="0.08s" fill="freeze"/>
+      <rect x="128" y="1" width="76.0" height="8" rx="4" fill="#22D3EE">
+        <animate attributeName="width" from="0" to="76.0" dur="0.9s" begin="0.08s" fill="freeze"/>
       </rect>
-      <text x="656" y="9" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#94A3B8">21.90% · 257.2 KB</text>
+      <text x="656" y="9" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#94A3B8">21.12% · 257.2 KB</text>
     </g>
     <g transform="translate(40, 178)">
       <circle cx="5" cy="5" r="4" fill="#FBBF24"/>
       <text x="18" y="9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#F8FAFC">JavaScript</text>
       <rect x="128" y="1" width="360" height="8" rx="4" fill="#1E293B"/>
-      <rect x="128" y="1" width="64.8" height="8" rx="4" fill="#FBBF24">
-        <animate attributeName="width" from="0" to="64.8" dur="0.9s" begin="0.16s" fill="freeze"/>
+      <rect x="128" y="1" width="62.5" height="8" rx="4" fill="#FBBF24">
+        <animate attributeName="width" from="0" to="62.5" dur="0.9s" begin="0.16s" fill="freeze"/>
       </rect>
-      <text x="656" y="9" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#94A3B8">17.99% · 211.2 KB</text>
+      <text x="656" y="9" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#94A3B8">17.35% · 211.2 KB</text>
     </g>
     <g transform="translate(40, 206)">
       <circle cx="5" cy="5" r="4" fill="#FB7185"/>
       <text x="18" y="9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#F8FAFC">HTML</text>
       <rect x="128" y="1" width="360" height="8" rx="4" fill="#1E293B"/>
-      <rect x="128" y="1" width="26.1" height="8" rx="4" fill="#FB7185">
-        <animate attributeName="width" from="0" to="26.1" dur="0.9s" begin="0.24s" fill="freeze"/>
+      <rect x="128" y="1" width="25.1" height="8" rx="4" fill="#FB7185">
+        <animate attributeName="width" from="0" to="25.1" dur="0.9s" begin="0.24s" fill="freeze"/>
       </rect>
-      <text x="656" y="9" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#94A3B8">7.24% · 84.9 KB</text>
+      <text x="656" y="9" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#94A3B8">6.98% · 84.9 KB</text>
     </g>
     <g transform="translate(40, 234)">
       <circle cx="5" cy="5" r="4" fill="#818CF8"/>
       <text x="18" y="9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#F8FAFC">CSS</text>
       <rect x="128" y="1" width="360" height="8" rx="4" fill="#1E293B"/>
-      <rect x="128" y="1" width="14.8" height="8" rx="4" fill="#818CF8">
-        <animate attributeName="width" from="0" to="14.8" dur="0.9s" begin="0.32s" fill="freeze"/>
+      <rect x="128" y="1" width="14.3" height="8" rx="4" fill="#818CF8">
+        <animate attributeName="width" from="0" to="14.3" dur="0.9s" begin="0.32s" fill="freeze"/>
       </rect>
-      <text x="656" y="9" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#94A3B8">4.12% · 48.4 KB</text>
+      <text x="656" y="9" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#94A3B8">3.97% · 48.4 KB</text>
     </g>
     <g transform="translate(40, 262)">
       <circle cx="5" cy="5" r="4" fill="#34D399"/>
       <text x="18" y="9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#F8FAFC">C++</text>
       <rect x="128" y="1" width="360" height="8" rx="4" fill="#1E293B"/>
-      <rect x="128" y="1" width="5.7" height="8" rx="4" fill="#34D399">
-        <animate attributeName="width" from="0" to="5.7" dur="0.9s" begin="0.40s" fill="freeze"/>
+      <rect x="128" y="1" width="5.5" height="8" rx="4" fill="#34D399">
+        <animate attributeName="width" from="0" to="5.5" dur="0.9s" begin="0.40s" fill="freeze"/>
       </rect>
-      <text x="656" y="9" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#94A3B8">1.58% · 18.5 KB</text>
+      <text x="656" y="9" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#94A3B8">1.52% · 18.5 KB</text>
     </g>
   <text x="752" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.8" fill="#818CF8">02 // ACCOUNT METRICS</text>
   <text x="1160" y="46" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#64748B">LIVE API</text>
-  <text x="752" y="66" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#94A3B8">Verified GitHub REST snapshot · 2026-12-27</text>
+  <text x="752" y="66" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#94A3B8">Verified GitHub REST snapshot · 2026-12-28</text>
   
     <g transform="translate(752, 82)">
       <rect width="196" height="88" rx="10" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
@@ -83,21 +83,21 @@
       <rect width="196" height="88" rx="10" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
       <rect x="14" y="0" width="44" height="2" rx="1" fill="#22D3EE"/>
       <text x="16" y="26" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="1.2" fill="#64748B">TOTAL COMMITS</text>
-      <text x="16" y="56" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="25" font-weight="800" fill="#F8FAFC">128</text>
+      <text x="16" y="56" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="25" font-weight="800" fill="#F8FAFC">133</text>
       <text x="16" y="75" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#94A3B8">verified on main</text>
     </g>
     <g transform="translate(752, 186)">
       <rect width="196" height="88" rx="10" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
       <rect x="14" y="0" width="44" height="2" rx="1" fill="#818CF8"/>
       <text x="16" y="26" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="1.2" fill="#64748B">STARS / FORKS</text>
-      <text x="16" y="56" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="25" font-weight="800" fill="#F8FAFC">3 / 1</text>
+      <text x="16" y="56" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="25" font-weight="800" fill="#F8FAFC">10 / 1</text>
       <text x="16" y="75" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#94A3B8">community signal</text>
     </g>
     <g transform="translate(964, 186)">
       <rect width="196" height="88" rx="10" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
       <rect x="14" y="0" width="44" height="2" rx="1" fill="#34D399"/>
       <text x="16" y="26" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="1.2" fill="#64748B">CODE VOLUME</text>
-      <text x="16" y="56" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="25" font-weight="800" fill="#F8FAFC">1.17 MB</text>
+      <text x="16" y="56" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="25" font-weight="800" fill="#F8FAFC">1.22 MB</text>
       <text x="16" y="75" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#94A3B8">10 languages</text>
     </g>
 </svg>
