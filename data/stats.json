@@ -8,7 +8,7 @@
   "total_stars": 10,
   "total_forks": 1,
   "total_commits": 133,
-  "total_code_bytes": 1217493,
+  "total_code_bytes": 1219499,
   "latest_push": "2026-12-28",
   "created_at": "2026-04",
   "pages_url": "https://rahuljaiswal11-max.github.io/rahuljaiswal11-max/",
@@ -16,22 +16,22 @@
     {
       "name": "Python",
       "bytes": 579394,
-      "pct": 47.59
+      "pct": 47.51
     },
     {
       "name": "TypeScript",
       "bytes": 257164,
-      "pct": 21.12
+      "pct": 21.09
     },
     {
       "name": "JavaScript",
       "bytes": 211245,
-      "pct": 17.35
+      "pct": 17.32
     },
     {
       "name": "HTML",
       "bytes": 84948,
-      "pct": 6.98
+      "pct": 6.97
     },
     {
       "name": "CSS",
@@ -40,8 +40,8 @@
     },
     {
       "name": "C++",
-      "bytes": 18492,
-      "pct": 1.52
+      "bytes": 20498,
+      "pct": 1.68
     },
     {
       "name": "Kotlin",
@@ -125,10 +125,6 @@
   },
   "commit_velocity_14d": [
     {
-      "date": "2026-12-15",
-      "commits": 0
-    },
-    {
       "date": "2026-12-16",
       "commits": 0
     },
@@ -179,6 +175,10 @@
     {
       "date": "2026-12-28",
       "commits": 3
+    },
+    {
+      "date": "2026-12-29",
+      "commits": 0
     }
   ],
   "recent_logs": [
@@ -260,7 +260,7 @@
       "stars": 1,
       "forks": 0,
       "commits": 66,
-      "size_kb": 82,
+      "size_kb": 86,
       "pushed_at": "2026-12-28"
     },
     {
@@ -271,7 +271,7 @@
       "stars": 1,
       "forks": 0,
       "commits": 25,
-      "size_kb": 57,
+      "size_kb": 60,
       "pushed_at": "2026-12-28"
     },
     {
