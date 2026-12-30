@@ -99,13 +99,13 @@
       <rect width="148" height="40" rx="8" fill="#0F172A" fill-opacity="0.94" stroke="#1E293B" stroke-width="1"/>
       <rect x="0" y="10" width="2.5" height="20" rx="1.25" fill="#22D3EE" opacity="0.95"/>
       <text x="14" y="16" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" font-weight="600" letter-spacing="1.2" fill="#64748B">COMMITS</text>
-      <text x="14" y="31" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.4" fill="#F8FAFC">133 TOTAL</text>
+      <text x="14" y="31" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.4" fill="#F8FAFC">140 TOTAL</text>
     </g>
     <g transform="translate(374, 228)">
       <rect width="138" height="40" rx="8" fill="#0F172A" fill-opacity="0.94" stroke="#1E293B" stroke-width="1"/>
       <rect x="0" y="10" width="2.5" height="20" rx="1.25" fill="#818CF8" opacity="0.95"/>
       <text x="14" y="16" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" font-weight="600" letter-spacing="1.2" fill="#64748B">DSA</text>
-      <text x="14" y="31" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.4" fill="#F8FAFC">34 UNIQUE</text>
+      <text x="14" y="31" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.4" fill="#F8FAFC">37 UNIQUE</text>
     </g>
     <g transform="translate(524, 228)">
       <rect width="138" height="40" rx="8" fill="#0F172A" fill-opacity="0.94" stroke="#1E293B" stroke-width="1"/>

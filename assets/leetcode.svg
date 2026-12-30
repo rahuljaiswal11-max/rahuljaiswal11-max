@@ -14,43 +14,43 @@
 
   <g transform="translate(154, 164)">
     <circle r="68" fill="none" stroke="#1E293B" stroke-width="12"/>
-    <circle r="68" fill="none" stroke="#34D399" stroke-width="12" stroke-dasharray="289.03 427.26" stroke-dashoffset="0" transform="rotate(-90)"/>
-    <circle r="68" fill="none" stroke="#FBBF24" stroke-width="12" stroke-dasharray="100.53 427.26" stroke-dashoffset="-289.03" transform="rotate(-90)"/>
-    <circle r="68" fill="none" stroke="#FB7185" stroke-width="12" stroke-dasharray="25.13 427.26" stroke-dashoffset="-389.56" transform="rotate(-90)"/>
-    <circle r="68" fill="none" stroke="#38BDF8" stroke-width="12" stroke-dasharray="12.57 427.26" stroke-dashoffset="-414.69" transform="rotate(-90)"/>
-    <text y="-2" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" fill="#F8FAFC">34</text>
+    <circle r="68" fill="none" stroke="#34D399" stroke-width="12" stroke-dasharray="288.69 427.26" stroke-dashoffset="0" transform="rotate(-90)"/>
+    <circle r="68" fill="none" stroke="#FBBF24" stroke-width="12" stroke-dasharray="103.93 427.26" stroke-dashoffset="-288.69" transform="rotate(-90)"/>
+    <circle r="68" fill="none" stroke="#FB7185" stroke-width="12" stroke-dasharray="23.09 427.26" stroke-dashoffset="-392.61" transform="rotate(-90)"/>
+    <circle r="68" fill="none" stroke="#38BDF8" stroke-width="12" stroke-dasharray="11.55 427.26" stroke-dashoffset="-415.71" transform="rotate(-90)"/>
+    <text y="-2" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" fill="#F8FAFC">37</text>
     <text y="20" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="1.4" fill="#64748B">UNIQUE SOLVED</text>
   </g>
   
     <g transform="translate(300, 98)">
       <text x="0" y="10" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1" fill="#34D399">EASY</text>
       <rect x="92" y="2" width="330" height="9" rx="4.5" fill="#1E293B"/>
-      <rect x="92" y="2" width="223.2" height="9" rx="4.5" fill="#34D399">
-        <animate attributeName="width" from="0" to="223.2" dur="0.85s" begin="0.00s" fill="freeze"/>
+      <rect x="92" y="2" width="223.0" height="9" rx="4.5" fill="#34D399">
+        <animate attributeName="width" from="0" to="223.0" dur="0.85s" begin="0.00s" fill="freeze"/>
       </rect>
-      <text x="518" y="10" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#F8FAFC">23 <tspan font-weight="400" fill="#64748B">(68%)</tspan></text>
+      <text x="518" y="10" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#F8FAFC">25 <tspan font-weight="400" fill="#64748B">(68%)</tspan></text>
     </g>
     <g transform="translate(300, 134)">
       <text x="0" y="10" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1" fill="#FBBF24">MEDIUM</text>
       <rect x="92" y="2" width="330" height="9" rx="4.5" fill="#1E293B"/>
-      <rect x="92" y="2" width="77.6" height="9" rx="4.5" fill="#FBBF24">
-        <animate attributeName="width" from="0" to="77.6" dur="0.85s" begin="0.10s" fill="freeze"/>
+      <rect x="92" y="2" width="80.3" height="9" rx="4.5" fill="#FBBF24">
+        <animate attributeName="width" from="0" to="80.3" dur="0.85s" begin="0.10s" fill="freeze"/>
       </rect>
-      <text x="518" y="10" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#F8FAFC">8 <tspan font-weight="400" fill="#64748B">(24%)</tspan></text>
+      <text x="518" y="10" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#F8FAFC">9 <tspan font-weight="400" fill="#64748B">(24%)</tspan></text>
     </g>
     <g transform="translate(300, 170)">
       <text x="0" y="10" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1" fill="#FB7185">HARD</text>
       <rect x="92" y="2" width="330" height="9" rx="4.5" fill="#1E293B"/>
-      <rect x="92" y="2" width="19.4" height="9" rx="4.5" fill="#FB7185">
-        <animate attributeName="width" from="0" to="19.4" dur="0.85s" begin="0.20s" fill="freeze"/>
+      <rect x="92" y="2" width="17.8" height="9" rx="4.5" fill="#FB7185">
+        <animate attributeName="width" from="0" to="17.8" dur="0.85s" begin="0.20s" fill="freeze"/>
       </rect>
-      <text x="518" y="10" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#F8FAFC">2 <tspan font-weight="400" fill="#64748B">(6%)</tspan></text>
+      <text x="518" y="10" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#F8FAFC">2 <tspan font-weight="400" fill="#64748B">(5%)</tspan></text>
     </g>
     <g transform="translate(300, 206)">
       <text x="0" y="10" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1" fill="#38BDF8">CF BASIC</text>
       <rect x="92" y="2" width="330" height="9" rx="4.5" fill="#1E293B"/>
-      <rect x="92" y="2" width="9.7" height="9" rx="4.5" fill="#38BDF8">
-        <animate attributeName="width" from="0" to="9.7" dur="0.85s" begin="0.30s" fill="freeze"/>
+      <rect x="92" y="2" width="8.9" height="9" rx="4.5" fill="#38BDF8">
+        <animate attributeName="width" from="0" to="8.9" dur="0.85s" begin="0.30s" fill="freeze"/>
       </rect>
       <text x="518" y="10" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#F8FAFC">1 <tspan font-weight="400" fill="#64748B">(3%)</tspan></text>
     </g>
@@ -72,5 +72,5 @@
     <text x="16" y="44" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#F8FAFC">SET CODEFORCES_HANDLE</text>
   </g>
 
-  <text x="870" y="246" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#64748B">100-DAYS-DSA: C++ 19 · JAVA 6 · PY 4</text>
+  <text x="870" y="246" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#64748B">100-DAYS-DSA: C++ 22 · JAVA 6 · PY 4</text>
 </svg>

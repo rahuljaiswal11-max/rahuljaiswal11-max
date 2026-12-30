@@ -7,46 +7,46 @@
   "project_repos": 10,
   "total_stars": 10,
   "total_forks": 1,
-  "total_commits": 133,
-  "total_code_bytes": 1219499,
-  "latest_push": "2026-12-28",
+  "total_commits": 140,
+  "total_code_bytes": 1221018,
+  "latest_push": "2026-12-30",
   "created_at": "2026-04",
   "pages_url": "https://rahuljaiswal11-max.github.io/rahuljaiswal11-max/",
   "languages": [
     {
       "name": "Python",
       "bytes": 579394,
-      "pct": 47.51
+      "pct": 47.45
     },
     {
       "name": "TypeScript",
       "bytes": 257164,
-      "pct": 21.09
+      "pct": 21.06
     },
     {
       "name": "JavaScript",
       "bytes": 211245,
-      "pct": 17.32
+      "pct": 17.3
     },
     {
       "name": "HTML",
       "bytes": 84948,
-      "pct": 6.97
+      "pct": 6.96
     },
     {
       "name": "CSS",
       "bytes": 48366,
-      "pct": 3.97
+      "pct": 3.96
     },
     {
       "name": "C++",
-      "bytes": 20498,
-      "pct": 1.68
+      "bytes": 22017,
+      "pct": 1.8
     },
     {
       "name": "Kotlin",
       "bytes": 10795,
-      "pct": 0.89
+      "pct": 0.88
     },
     {
       "name": "Java",
@@ -65,17 +65,17 @@
     }
   ],
   "dsa": {
-    "unique_total": 34,
+    "unique_total": 37,
     "difficulty": {
-      "easy": 23,
-      "medium": 8,
+      "easy": 25,
+      "medium": 9,
       "hard": 2,
       "basic": 1
     },
     "sources": {
       "Codeforces-Solutions": {
-        "total": 22,
-        "easy": 13,
+        "total": 23,
+        "easy": 14,
         "medium": 6,
         "hard": 2,
         "basic": 1,
@@ -90,20 +90,20 @@
         "max_streak": 4
       },
       "100-Days-DSA": {
-        "folders": 29,
+        "folders": 32,
         "languages": {
-          "C++": 19,
+          "C++": 22,
           "Java": 6,
           "Python": 4
         }
       }
     },
     "dsa100_languages": {
-      "C++": 19,
+      "C++": 22,
       "Java": 6,
       "Python": 4
     },
-    "dsa100_folders": 29
+    "dsa100_folders": 32
   },
   "platforms": {
     "leetcode": {
@@ -124,10 +124,6 @@
     }
   },
   "commit_velocity_14d": [
-    {
-      "date": "2026-12-16",
-      "commits": 0
-    },
     {
       "date": "2026-12-17",
       "commits": 0
@@ -150,7 +146,7 @@
     },
     {
       "date": "2026-12-22",
-      "commits": 3
+      "commits": 2
     },
     {
       "date": "2026-12-23",
@@ -166,11 +162,11 @@
     },
     {
       "date": "2026-12-26",
-      "commits": 10
+      "commits": 8
     },
     {
       "date": "2026-12-27",
-      "commits": 17
+      "commits": 13
     },
     {
       "date": "2026-12-28",
@@ -178,23 +174,34 @@
     },
     {
       "date": "2026-12-29",
-      "commits": 0
+      "commits": 3
+    },
+    {
+      "date": "2026-12-30",
+      "commits": 4
     }
   ],
   "recent_logs": [
     {
       "repo": "100-Days-DSA",
-      "sha": "33306ea",
-      "date": "2026-12-28",
-      "message": "Time: 2 ms (79.79%) | Memory: 11.3 MB (77.75%) - LeetSync",
-      "url": "https://github.com/rahuljaiswal11-max/100-Days-DSA/commit/33306ea65c888ed57bef2f65e584f45c2406ffa6"
+      "sha": "65b531b",
+      "date": "2026-12-30",
+      "message": "Time: 338 ms (19.94%) | Memory: 81.2 MB (28.17%) - LeetSync",
+      "url": "https://github.com/rahuljaiswal11-max/100-Days-DSA/commit/65b531b297f20e4365c514a17ee21348253c7a73"
     },
     {
       "repo": "100-Days-DSA",
-      "sha": "4ed61c2",
-      "date": "2026-12-28",
-      "message": "Added README.md file for Minimum Window Substring",
-      "url": "https://github.com/rahuljaiswal11-max/100-Days-DSA/commit/4ed61c288c116da1a755026981abea5563dd6d95"
+      "sha": "7ba4920",
+      "date": "2026-12-30",
+      "message": "Added README.md file for Longest Substring Without Repeating Characters",
+      "url": "https://github.com/rahuljaiswal11-max/100-Days-DSA/commit/7ba49207ad70850c57abea453516228cb740ad77"
+    },
+    {
+      "repo": "Codeforces-Solutions",
+      "sha": "f7cbc3f",
+      "date": "2026-12-29",
+      "message": "[Syncode] LeetCode/Easy/Majority Element",
+      "url": "https://github.com/rahuljaiswal11-max/Codeforces-Solutions/commit/f7cbc3f5ad94dd345fcc2edfb3f3f4ca66ae960d"
     },
     {
       "repo": "Codeforces-Solutions",
@@ -230,13 +237,6 @@
       "date": "2026-12-27",
       "message": "feat: simplify Eye Control to pure real-webcam full-website eye cursor (v11, remove AAC/keyb",
       "url": "https://github.com/rahuljaiswal11-max/eyetext-ai/commit/279ccdd12a7661787fca22743b2443eebcc1f947"
-    },
-    {
-      "repo": "Codeforces-Solutions",
-      "sha": "ecf4140",
-      "date": "2026-12-26",
-      "message": "[Syncode] LeetCode/Medium/Find Minimum in Rotated Sorted Array",
-      "url": "https://github.com/rahuljaiswal11-max/Codeforces-Solutions/commit/ecf4140721521112b47ce8d53d96aacb8efe720b"
     }
   ],
   "interactions": {
@@ -259,9 +259,9 @@
       "primary_language": "C++",
       "stars": 1,
       "forks": 0,
-      "commits": 66,
-      "size_kb": 86,
-      "pushed_at": "2026-12-28"
+      "commits": 72,
+      "size_kb": 98,
+      "pushed_at": "2026-12-30"
     },
     {
       "name": "Codeforces-Solutions",
@@ -270,9 +270,9 @@
       "primary_language": "C++",
       "stars": 1,
       "forks": 0,
-      "commits": 25,
-      "size_kb": 60,
-      "pushed_at": "2026-12-28"
+      "commits": 26,
+      "size_kb": 64,
+      "pushed_at": "2026-12-29"
     },
     {
       "name": "eyetext-ai",
