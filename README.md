@@ -212,12 +212,12 @@ flowchart LR
 <br />
 
 <!-- STATS:START -->
-> **Verified Snapshot (`2026-12-30`):** `10` project repositories · `140` total commits · `1.22 MB` across `10` languages · `37` unique DSA problems (`25` Easy / `9` Medium / `2` Hard / `1` CF Basic)
+> **Verified Snapshot (`2026-12-31`):** `10` project repositories · `143` total commits · `1.22 MB` across `10` languages · `38` unique DSA problems (`25` Easy / `10` Medium / `2` Hard / `1` CF Basic)
 
 | Repository | Primary | Commits | Stars | Forks | Last Push |
 | :--- | :--- | :---: | :---: | :---: | :---: |
-| [`100-Days-DSA`](https://github.com/rahuljaiswal11-max/100-Days-DSA) | `C++` | 72 | 1 | 0 | `2026-12-30` |
-| [`Codeforces-Solutions`](https://github.com/rahuljaiswal11-max/Codeforces-Solutions) | `C++` | 26 | 1 | 0 | `2026-12-29` |
+| [`100-Days-DSA`](https://github.com/rahuljaiswal11-max/100-Days-DSA) | `C++` | 74 | 1 | 0 | `2026-12-31` |
+| [`Codeforces-Solutions`](https://github.com/rahuljaiswal11-max/Codeforces-Solutions) | `C++` | 27 | 1 | 0 | `2026-12-31` |
 | [`eyetext-ai`](https://github.com/rahuljaiswal11-max/eyetext-ai) | `Python` | 19 | 1 | 0 | `2026-12-27` |
 | [`osteology-hud`](https://github.com/rahuljaiswal11-max/osteology-hud) | `TypeScript` | 7 | 1 | 0 | `2026-12-27` |
 | [`NexText-AI`](https://github.com/rahuljaiswal11-max/NexText-AI) | `Python` | 2 | 1 | 0 | `2026-12-12` |
@@ -271,10 +271,10 @@ flowchart LR
 <!-- LOGS:START -->
 | Date | Repository | Commit | Summary |
 | :---: | :--- | :---: | :--- |
-| `2026-12-30` | [`100-Days-DSA`](https://github.com/rahuljaiswal11-max/100-Days-DSA) | [`65b531b`](https://github.com/rahuljaiswal11-max/100-Days-DSA/commit/65b531b297f20e4365c514a17ee21348253c7a73) | Time: 338 ms (19.94%) \| Memory: 81.2 MB (28.17%) - LeetSync |
-| `2026-12-30` | [`100-Days-DSA`](https://github.com/rahuljaiswal11-max/100-Days-DSA) | [`7ba4920`](https://github.com/rahuljaiswal11-max/100-Days-DSA/commit/7ba49207ad70850c57abea453516228cb740ad77) | Added README.md file for Longest Substring Without Repeating Characters |
+| `2026-12-31` | [`100-Days-DSA`](https://github.com/rahuljaiswal11-max/100-Days-DSA) | [`32bbb24`](https://github.com/rahuljaiswal11-max/100-Days-DSA/commit/32bbb24990454a98ac71391d8ffb341d6bf438c8) | Time: 59 ms (34.31%) \| Memory: 51 MB (14.27%) - LeetSync |
+| `2026-12-31` | [`100-Days-DSA`](https://github.com/rahuljaiswal11-max/100-Days-DSA) | [`0fbf97c`](https://github.com/rahuljaiswal11-max/100-Days-DSA/commit/0fbf97ce55cb7be6b6a2a193ad218871d55de474) | Added README.md file for Subarray Sum Equals K |
+| `2026-12-31` | [`Codeforces-Solutions`](https://github.com/rahuljaiswal11-max/Codeforces-Solutions) | [`4d0b749`](https://github.com/rahuljaiswal11-max/Codeforces-Solutions/commit/4d0b7497dc882ebe69c3b472197ab7bbe7d3a661) | [Syncode] LeetCode/Medium/Subarray Sum Equals K |
 | `2026-12-29` | [`Codeforces-Solutions`](https://github.com/rahuljaiswal11-max/Codeforces-Solutions) | [`f7cbc3f`](https://github.com/rahuljaiswal11-max/Codeforces-Solutions/commit/f7cbc3f5ad94dd345fcc2edfb3f3f4ca66ae960d) | [Syncode] LeetCode/Easy/Majority Element |
-| `2026-12-28` | [`Codeforces-Solutions`](https://github.com/rahuljaiswal11-max/Codeforces-Solutions) | [`7e7fb41`](https://github.com/rahuljaiswal11-max/Codeforces-Solutions/commit/7e7fb4176b4880c8829c7de83005bd4c1d154cc3) | [Syncode] LeetCode/Hard/Minimum Window Substring |
 | `2026-12-27` | [`osteology-hud`](https://github.com/rahuljaiswal11-max/osteology-hud) | [`e8418d4`](https://github.com/rahuljaiswal11-max/osteology-hud/commit/e8418d482f02329a4e7b0a8a0c7dbfa3893369f5) | feat: add adaptive developer dashboard, SVG telemetry, templates, and CI (#1) |
 | `2026-12-27` | [`osteology-hud`](https://github.com/rahuljaiswal11-max/osteology-hud) | [`e1b49fb`](https://github.com/rahuljaiswal11-max/osteology-hud/commit/e1b49fbdd96a5ae216f7e36b6cc50bb91432fb28) | chore: use relative asset base paths for GitHub Pages compatibility |
 | `2026-12-27` | [`eyetext-ai`](https://github.com/rahuljaiswal11-max/eyetext-ai) | [`f7abcbb`](https://github.com/rahuljaiswal11-max/eyetext-ai/commit/f7abcbbeb2f3d00129ba82c4217fa3b5527e6ad8) | feat: add adaptive developer dashboard, benchmark SVGs, and templates (#2) |

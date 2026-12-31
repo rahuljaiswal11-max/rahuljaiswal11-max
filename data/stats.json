@@ -7,9 +7,9 @@
   "project_repos": 10,
   "total_stars": 10,
   "total_forks": 1,
-  "total_commits": 140,
+  "total_commits": 143,
   "total_code_bytes": 1221018,
-  "latest_push": "2026-12-30",
+  "latest_push": "2026-12-31",
   "created_at": "2026-04",
   "pages_url": "https://rahuljaiswal11-max.github.io/rahuljaiswal11-max/",
   "languages": [
@@ -65,18 +65,18 @@
     }
   ],
   "dsa": {
-    "unique_total": 37,
+    "unique_total": 38,
     "difficulty": {
       "easy": 25,
-      "medium": 9,
+      "medium": 10,
       "hard": 2,
       "basic": 1
     },
     "sources": {
       "Codeforces-Solutions": {
-        "total": 23,
+        "total": 24,
         "easy": 14,
-        "medium": 6,
+        "medium": 7,
         "hard": 2,
         "basic": 1,
         "max_streak": 5
@@ -90,20 +90,20 @@
         "max_streak": 4
       },
       "100-Days-DSA": {
-        "folders": 32,
+        "folders": 33,
         "languages": {
-          "C++": 22,
+          "C++": 23,
           "Java": 6,
           "Python": 4
         }
       }
     },
     "dsa100_languages": {
-      "C++": 22,
+      "C++": 23,
       "Java": 6,
       "Python": 4
     },
-    "dsa100_folders": 32
+    "dsa100_folders": 33
   },
   "platforms": {
     "leetcode": {
@@ -125,10 +125,6 @@
   },
   "commit_velocity_14d": [
     {
-      "date": "2026-12-17",
-      "commits": 0
-    },
-    {
       "date": "2026-12-18",
       "commits": 0
     },
@@ -146,7 +142,7 @@
     },
     {
       "date": "2026-12-22",
-      "commits": 2
+      "commits": 1
     },
     {
       "date": "2026-12-23",
@@ -166,7 +162,7 @@
     },
     {
       "date": "2026-12-27",
-      "commits": 13
+      "commits": 11
     },
     {
       "date": "2026-12-28",
@@ -179,22 +175,33 @@
     {
       "date": "2026-12-30",
       "commits": 4
+    },
+    {
+      "date": "2026-12-31",
+      "commits": 3
     }
   ],
   "recent_logs": [
     {
       "repo": "100-Days-DSA",
-      "sha": "65b531b",
-      "date": "2026-12-30",
-      "message": "Time: 338 ms (19.94%) | Memory: 81.2 MB (28.17%) - LeetSync",
-      "url": "https://github.com/rahuljaiswal11-max/100-Days-DSA/commit/65b531b297f20e4365c514a17ee21348253c7a73"
+      "sha": "32bbb24",
+      "date": "2026-12-31",
+      "message": "Time: 59 ms (34.31%) | Memory: 51 MB (14.27%) - LeetSync",
+      "url": "https://github.com/rahuljaiswal11-max/100-Days-DSA/commit/32bbb24990454a98ac71391d8ffb341d6bf438c8"
     },
     {
       "repo": "100-Days-DSA",
-      "sha": "7ba4920",
-      "date": "2026-12-30",
-      "message": "Added README.md file for Longest Substring Without Repeating Characters",
-      "url": "https://github.com/rahuljaiswal11-max/100-Days-DSA/commit/7ba49207ad70850c57abea453516228cb740ad77"
+      "sha": "0fbf97c",
+      "date": "2026-12-31",
+      "message": "Added README.md file for Subarray Sum Equals K",
+      "url": "https://github.com/rahuljaiswal11-max/100-Days-DSA/commit/0fbf97ce55cb7be6b6a2a193ad218871d55de474"
+    },
+    {
+      "repo": "Codeforces-Solutions",
+      "sha": "4d0b749",
+      "date": "2026-12-31",
+      "message": "[Syncode] LeetCode/Medium/Subarray Sum Equals K",
+      "url": "https://github.com/rahuljaiswal11-max/Codeforces-Solutions/commit/4d0b7497dc882ebe69c3b472197ab7bbe7d3a661"
     },
     {
       "repo": "Codeforces-Solutions",
@@ -202,13 +209,6 @@
       "date": "2026-12-29",
       "message": "[Syncode] LeetCode/Easy/Majority Element",
       "url": "https://github.com/rahuljaiswal11-max/Codeforces-Solutions/commit/f7cbc3f5ad94dd345fcc2edfb3f3f4ca66ae960d"
-    },
-    {
-      "repo": "Codeforces-Solutions",
-      "sha": "7e7fb41",
-      "date": "2026-12-28",
-      "message": "[Syncode] LeetCode/Hard/Minimum Window Substring",
-      "url": "https://github.com/rahuljaiswal11-max/Codeforces-Solutions/commit/7e7fb4176b4880c8829c7de83005bd4c1d154cc3"
     },
     {
       "repo": "osteology-hud",
@@ -259,9 +259,9 @@
       "primary_language": "C++",
       "stars": 1,
       "forks": 0,
-      "commits": 72,
+      "commits": 74,
       "size_kb": 98,
-      "pushed_at": "2026-12-30"
+      "pushed_at": "2026-12-31"
     },
     {
       "name": "Codeforces-Solutions",
@@ -270,9 +270,9 @@
       "primary_language": "C++",
       "stars": 1,
       "forks": 0,
-      "commits": 26,
+      "commits": 27,
       "size_kb": 64,
-      "pushed_at": "2026-12-29"
+      "pushed_at": "2026-12-31"
     },
     {
       "name": "eyetext-ai",
