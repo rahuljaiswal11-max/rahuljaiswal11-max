@@ -7,41 +7,41 @@
   "project_repos": 10,
   "total_stars": 10,
   "total_forks": 1,
-  "total_commits": 143,
-  "total_code_bytes": 1221018,
-  "latest_push": "2026-12-31",
+  "total_commits": 151,
+  "total_code_bytes": 1224140,
+  "latest_push": "2027-01-01",
   "created_at": "2026-04",
   "pages_url": "https://rahuljaiswal11-max.github.io/rahuljaiswal11-max/",
   "languages": [
     {
       "name": "Python",
       "bytes": 579394,
-      "pct": 47.45
+      "pct": 47.33
     },
     {
       "name": "TypeScript",
       "bytes": 257164,
-      "pct": 21.06
+      "pct": 21.01
     },
     {
       "name": "JavaScript",
       "bytes": 211245,
-      "pct": 17.3
+      "pct": 17.26
     },
     {
       "name": "HTML",
       "bytes": 84948,
-      "pct": 6.96
+      "pct": 6.94
     },
     {
       "name": "CSS",
       "bytes": 48366,
-      "pct": 3.96
+      "pct": 3.95
     },
     {
       "name": "C++",
-      "bytes": 22017,
-      "pct": 1.8
+      "bytes": 25139,
+      "pct": 2.05
     },
     {
       "name": "Kotlin",
@@ -65,18 +65,18 @@
     }
   ],
   "dsa": {
-    "unique_total": 38,
+    "unique_total": 41,
     "difficulty": {
       "easy": 25,
-      "medium": 10,
+      "medium": 13,
       "hard": 2,
       "basic": 1
     },
     "sources": {
       "Codeforces-Solutions": {
-        "total": 24,
+        "total": 26,
         "easy": 14,
-        "medium": 7,
+        "medium": 9,
         "hard": 2,
         "basic": 1,
         "max_streak": 5
@@ -90,20 +90,20 @@
         "max_streak": 4
       },
       "100-Days-DSA": {
-        "folders": 33,
+        "folders": 36,
         "languages": {
-          "C++": 23,
+          "C++": 26,
           "Java": 6,
           "Python": 4
         }
       }
     },
     "dsa100_languages": {
-      "C++": 23,
+      "C++": 26,
       "Java": 6,
       "Python": 4
     },
-    "dsa100_folders": 33
+    "dsa100_folders": 36
   },
   "platforms": {
     "leetcode": {
@@ -125,10 +125,6 @@
   },
   "commit_velocity_14d": [
     {
-      "date": "2026-12-18",
-      "commits": 0
-    },
-    {
       "date": "2026-12-19",
       "commits": 0
     },
@@ -142,11 +138,11 @@
     },
     {
       "date": "2026-12-22",
-      "commits": 1
+      "commits": 0
     },
     {
       "date": "2026-12-23",
-      "commits": 2
+      "commits": 1
     },
     {
       "date": "2026-12-24",
@@ -166,49 +162,53 @@
     },
     {
       "date": "2026-12-28",
-      "commits": 3
+      "commits": 1
     },
     {
       "date": "2026-12-29",
-      "commits": 3
+      "commits": 1
     },
     {
       "date": "2026-12-30",
-      "commits": 4
+      "commits": 2
     },
     {
       "date": "2026-12-31",
-      "commits": 3
+      "commits": 6
+    },
+    {
+      "date": "2027-01-01",
+      "commits": 5
     }
   ],
   "recent_logs": [
     {
       "repo": "100-Days-DSA",
-      "sha": "32bbb24",
-      "date": "2026-12-31",
-      "message": "Time: 59 ms (34.31%) | Memory: 51 MB (14.27%) - LeetSync",
-      "url": "https://github.com/rahuljaiswal11-max/100-Days-DSA/commit/32bbb24990454a98ac71391d8ffb341d6bf438c8"
+      "sha": "ba504a6",
+      "date": "2027-01-01",
+      "message": "Time: 87 ms (11.90%) | Memory: 94.3 MB (15.16%) - LeetSync",
+      "url": "https://github.com/rahuljaiswal11-max/100-Days-DSA/commit/ba504a6e29895d199ce3a017c1eac6ff3e936e06"
     },
     {
       "repo": "100-Days-DSA",
-      "sha": "0fbf97c",
-      "date": "2026-12-31",
-      "message": "Added README.md file for Subarray Sum Equals K",
-      "url": "https://github.com/rahuljaiswal11-max/100-Days-DSA/commit/0fbf97ce55cb7be6b6a2a193ad218871d55de474"
+      "sha": "9141ac0",
+      "date": "2027-01-01",
+      "message": "Added README.md file for Count Number of Nice Subarrays",
+      "url": "https://github.com/rahuljaiswal11-max/100-Days-DSA/commit/9141ac08abaece172bc93427328bb9bac91fd222"
     },
     {
       "repo": "Codeforces-Solutions",
-      "sha": "4d0b749",
-      "date": "2026-12-31",
-      "message": "[Syncode] LeetCode/Medium/Subarray Sum Equals K",
-      "url": "https://github.com/rahuljaiswal11-max/Codeforces-Solutions/commit/4d0b7497dc882ebe69c3b472197ab7bbe7d3a661"
+      "sha": "070c744",
+      "date": "2027-01-01",
+      "message": "[Syncode] LeetCode/Medium/Count Number of Nice Subarrays",
+      "url": "https://github.com/rahuljaiswal11-max/Codeforces-Solutions/commit/070c744e24db794694db77975d9c3a087494932d"
     },
     {
       "repo": "Codeforces-Solutions",
-      "sha": "f7cbc3f",
-      "date": "2026-12-29",
-      "message": "[Syncode] LeetCode/Easy/Majority Element",
-      "url": "https://github.com/rahuljaiswal11-max/Codeforces-Solutions/commit/f7cbc3f5ad94dd345fcc2edfb3f3f4ca66ae960d"
+      "sha": "da33f00",
+      "date": "2026-12-31",
+      "message": "[Syncode] LeetCode/Medium/Minimum Size Subarray Sum",
+      "url": "https://github.com/rahuljaiswal11-max/Codeforces-Solutions/commit/da33f009e26c3b6506964b402dd70fbd52a1c774"
     },
     {
       "repo": "osteology-hud",
@@ -259,9 +259,9 @@
       "primary_language": "C++",
       "stars": 1,
       "forks": 0,
-      "commits": 74,
-      "size_kb": 98,
-      "pushed_at": "2026-12-31"
+      "commits": 80,
+      "size_kb": 114,
+      "pushed_at": "2027-01-01"
     },
     {
       "name": "Codeforces-Solutions",
@@ -270,9 +270,9 @@
       "primary_language": "C++",
       "stars": 1,
       "forks": 0,
-      "commits": 27,
-      "size_kb": 64,
-      "pushed_at": "2026-12-31"
+      "commits": 29,
+      "size_kb": 75,
+      "pushed_at": "2027-01-01"
     },
     {
       "name": "eyetext-ai",

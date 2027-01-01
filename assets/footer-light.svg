@@ -19,5 +19,5 @@
     <animate attributeName="x" from="-260" to="1200" dur="5.8s" repeatCount="indefinite"/>
   </rect>
   <text x="36" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.4" fill="#475569">RAHULJAISWAL11-MAX // AUTONOMOUS HUD · PING #0001</text>
-  <text x="1164" y="42" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.2" fill="#64748B">AUTO-SYNCED VIA GITHUB ACTIONS · 2026-12-31</text>
+  <text x="1164" y="42" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.2" fill="#64748B">AUTO-SYNCED VIA GITHUB ACTIONS · 2027-01-01</text>
 </svg>

@@ -212,12 +212,12 @@ flowchart LR
 <br />
 
 <!-- STATS:START -->
-> **Verified Snapshot (`2026-12-31`):** `10` project repositories · `143` total commits · `1.22 MB` across `10` languages · `38` unique DSA problems (`25` Easy / `10` Medium / `2` Hard / `1` CF Basic)
+> **Verified Snapshot (`2027-01-01`):** `10` project repositories · `151` total commits · `1.22 MB` across `10` languages · `41` unique DSA problems (`25` Easy / `13` Medium / `2` Hard / `1` CF Basic)
 
 | Repository | Primary | Commits | Stars | Forks | Last Push |
 | :--- | :--- | :---: | :---: | :---: | :---: |
-| [`100-Days-DSA`](https://github.com/rahuljaiswal11-max/100-Days-DSA) | `C++` | 74 | 1 | 0 | `2026-12-31` |
-| [`Codeforces-Solutions`](https://github.com/rahuljaiswal11-max/Codeforces-Solutions) | `C++` | 27 | 1 | 0 | `2026-12-31` |
+| [`100-Days-DSA`](https://github.com/rahuljaiswal11-max/100-Days-DSA) | `C++` | 80 | 1 | 0 | `2027-01-01` |
+| [`Codeforces-Solutions`](https://github.com/rahuljaiswal11-max/Codeforces-Solutions) | `C++` | 29 | 1 | 0 | `2027-01-01` |
 | [`eyetext-ai`](https://github.com/rahuljaiswal11-max/eyetext-ai) | `Python` | 19 | 1 | 0 | `2026-12-27` |
 | [`osteology-hud`](https://github.com/rahuljaiswal11-max/osteology-hud) | `TypeScript` | 7 | 1 | 0 | `2026-12-27` |
 | [`NexText-AI`](https://github.com/rahuljaiswal11-max/NexText-AI) | `Python` | 2 | 1 | 0 | `2026-12-12` |
@@ -271,10 +271,10 @@ flowchart LR
 <!-- LOGS:START -->
 | Date | Repository | Commit | Summary |
 | :---: | :--- | :---: | :--- |
-| `2026-12-31` | [`100-Days-DSA`](https://github.com/rahuljaiswal11-max/100-Days-DSA) | [`32bbb24`](https://github.com/rahuljaiswal11-max/100-Days-DSA/commit/32bbb24990454a98ac71391d8ffb341d6bf438c8) | Time: 59 ms (34.31%) \| Memory: 51 MB (14.27%) - LeetSync |
-| `2026-12-31` | [`100-Days-DSA`](https://github.com/rahuljaiswal11-max/100-Days-DSA) | [`0fbf97c`](https://github.com/rahuljaiswal11-max/100-Days-DSA/commit/0fbf97ce55cb7be6b6a2a193ad218871d55de474) | Added README.md file for Subarray Sum Equals K |
-| `2026-12-31` | [`Codeforces-Solutions`](https://github.com/rahuljaiswal11-max/Codeforces-Solutions) | [`4d0b749`](https://github.com/rahuljaiswal11-max/Codeforces-Solutions/commit/4d0b7497dc882ebe69c3b472197ab7bbe7d3a661) | [Syncode] LeetCode/Medium/Subarray Sum Equals K |
-| `2026-12-29` | [`Codeforces-Solutions`](https://github.com/rahuljaiswal11-max/Codeforces-Solutions) | [`f7cbc3f`](https://github.com/rahuljaiswal11-max/Codeforces-Solutions/commit/f7cbc3f5ad94dd345fcc2edfb3f3f4ca66ae960d) | [Syncode] LeetCode/Easy/Majority Element |
+| `2027-01-01` | [`100-Days-DSA`](https://github.com/rahuljaiswal11-max/100-Days-DSA) | [`ba504a6`](https://github.com/rahuljaiswal11-max/100-Days-DSA/commit/ba504a6e29895d199ce3a017c1eac6ff3e936e06) | Time: 87 ms (11.90%) \| Memory: 94.3 MB (15.16%) - LeetSync |
+| `2027-01-01` | [`100-Days-DSA`](https://github.com/rahuljaiswal11-max/100-Days-DSA) | [`9141ac0`](https://github.com/rahuljaiswal11-max/100-Days-DSA/commit/9141ac08abaece172bc93427328bb9bac91fd222) | Added README.md file for Count Number of Nice Subarrays |
+| `2027-01-01` | [`Codeforces-Solutions`](https://github.com/rahuljaiswal11-max/Codeforces-Solutions) | [`070c744`](https://github.com/rahuljaiswal11-max/Codeforces-Solutions/commit/070c744e24db794694db77975d9c3a087494932d) | [Syncode] LeetCode/Medium/Count Number of Nice Subarrays |
+| `2026-12-31` | [`Codeforces-Solutions`](https://github.com/rahuljaiswal11-max/Codeforces-Solutions) | [`da33f00`](https://github.com/rahuljaiswal11-max/Codeforces-Solutions/commit/da33f009e26c3b6506964b402dd70fbd52a1c774) | [Syncode] LeetCode/Medium/Minimum Size Subarray Sum |
 | `2026-12-27` | [`osteology-hud`](https://github.com/rahuljaiswal11-max/osteology-hud) | [`e8418d4`](https://github.com/rahuljaiswal11-max/osteology-hud/commit/e8418d482f02329a4e7b0a8a0c7dbfa3893369f5) | feat: add adaptive developer dashboard, SVG telemetry, templates, and CI (#1) |
 | `2026-12-27` | [`osteology-hud`](https://github.com/rahuljaiswal11-max/osteology-hud) | [`e1b49fb`](https://github.com/rahuljaiswal11-max/osteology-hud/commit/e1b49fbdd96a5ae216f7e36b6cc50bb91432fb28) | chore: use relative asset base paths for GitHub Pages compatibility |
 | `2026-12-27` | [`eyetext-ai`](https://github.com/rahuljaiswal11-max/eyetext-ai) | [`f7abcbb`](https://github.com/rahuljaiswal11-max/eyetext-ai/commit/f7abcbbeb2f3d00129ba82c4217fa3b5527e6ad8) | feat: add adaptive developer dashboard, benchmark SVGs, and templates (#2) |
