@@ -125,10 +125,6 @@
   },
   "commit_velocity_14d": [
     {
-      "date": "2026-12-19",
-      "commits": 0
-    },
-    {
       "date": "2026-12-20",
       "commits": 0
     },
@@ -179,6 +175,10 @@
     {
       "date": "2027-01-01",
       "commits": 5
+    },
+    {
+      "date": "2027-01-02",
+      "commits": 0
     }
   ],
   "recent_logs": [
